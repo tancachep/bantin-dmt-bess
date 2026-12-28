@@ -11,52 +11,35 @@
       "summary": "Mức hoàn thuế VAT xuất khẩu pin đã giảm từ 9% xuống 6% trong giai đoạn 1/4–31/12/2026 và sẽ bỏ hẳn từ 1/1/2027. Giá pin nhập từ Trung Quốc cho đơn giao sau mốc này cần được hỏi lại.",
       "caveat": "Mức hoàn thuế tính theo ngày xuất khẩu trên tờ khai hải quan. Đặt hàng tuần này chưa giữ được 6% nếu hàng không thông quan xuất khẩu trước 31/12.",
       "status": "confirmed",
-      "visual": { "type": "bars", "title": "Hoàn thuế VAT xuất khẩu pin Trung Quốc", "unit": "%", "bars": [ { "label": "Trước 4/2026", "value": 9 }, { "label": "4–12/2026", "value": 6 }, { "label": "Từ 2027", "value": 0 } ] },
-      "sources": [ { "name": "ESS News (9/1/2026)", "url": "https://www.ess-news.com/2026/01/09/battery-export-costs-set-to-rise-as-china-cuts-vat-rebates/" } ]
-    },
-    {
-      "id": "cn-thue-tieu-thu",
-      "date": "2026-07-17",
-      "topic": "chinh-sach",
-      "tech": "both",
-      "title": "Trung Quốc đánh thuế tiêu thụ lên pin lưu trữ và tế bào quang điện",
-      "summary": "Pin Li-ion và các loại pin lưu trữ đã chịu thuế tiêu thụ 2% từ 1/9/2026, tăng lên 4% từ 1/9/2027. Tế bào quang điện chịu 2% từ 1/4/2027 và 4% từ 1/4/2028.",
-      "status": "confirmed",
-      "visual": { "type": "bars", "title": "Thuế tiêu thụ (%)", "unit": "%", "bars": [ { "label": "Pin 9/2026", "value": 2 }, { "label": "Pin 9/2027", "value": 4 }, { "label": "Cell 4/2027", "value": 2 }, { "label": "Cell 4/2028", "value": 4 } ] },
-      "sources": [ { "name": "pv magazine (17/7/2026)", "url": "https://www.pv-magazine.com/2026/07/17/china-imposes-new-consumption-tax-on-pv-cells-batteries-amid-industry-consolidation-push/" } ]
-    },
-    {
-      "id": "evn-qd-1382",
-      "date": "2026-12-25",
-      "topic": "chinh-sach",
-      "tech": "pv",
-      "title": "EVN ban hành QĐ 1382 về đấu nối điện mặt trời mái nhà",
-      "summary": "Quyết định ký ngày 18/11/2026, thay QĐ 378, quy định nghiệm thu 8 bước. Áp dụng cho hệ đấu nối trung áp trở lên có bán điện dư và thuộc diện điều khiển của điện lực. Điện lực phối hợp nghiệm thu trong 5 ngày làm việc kể từ khi chủ hệ thống đề nghị.",
-      "status": "confirmed",
-      "visual": { "type": "stat", "value": "5", "unit": "ngày làm việc", "caption": "Thời hạn điện lực phối hợp nghiệm thu" },
-      "sources": [ { "name": "Dân trí (25/12/2026)", "url": "https://dantri.com.vn/kinh-doanh/evn-ban-hanh-quy-dinh-moi-ve-ket-noi-dien-mat-troi-mai-nha-20261225145048259.htm" } ]
-    },
-    {
-      "id": "ho-tro-tinh",
-      "date": "2026-12-20",
-      "topic": "chinh-sach",
-      "tech": "both",
-      "title": "Nhiều tỉnh hỗ trợ tiền lắp điện mặt trời mái nhà từ 2027",
-      "summary": "Mức phổ biến 2–6 triệu đồng mỗi hộ. Phú Thọ hỗ trợ 7–10,5 triệu đồng cho hệ có lưu trữ giai đoạn 2027–2030 (Nghị quyết 39/2026). Thanh Hóa tới 10 triệu đồng cho hệ 3–10 kWp có pin từ 3 kWh.",
-      "status": "confirmed",
-      "visual": { "type": "bars", "title": "Mức hỗ trợ tối đa mỗi hộ", "unit": " tr", "bars": [ { "label": "Phú Thọ (ưu tiên)", "value": 10.5 }, { "label": "Thanh Hóa", "value": 10 }, { "label": "Hà Nội", "value": 6 }, { "label": "Đà Nẵng", "value": 6 } ] },
-      "sources": [ { "name": "Dân trí (20/12/2026)", "url": "https://dantri.com.vn/kinh-doanh/nhieu-tinh-ho-tro-tien-lap-dien-mat-troi-co-noi-len-toi-10-trieu-dong-20261220172545993.htm" }, { "name": "Soliq (trang đơn vị lắp đặt, 25/12)", "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi" } ]
-    },
-    {
-      "id": "24-34-tinh",
-      "date": "2026-12-25",
-      "topic": "chinh-sach",
-      "tech": "pv",
-      "title": "24/34 tỉnh, thành đã ban hành hỗ trợ cho hộ gia đình",
-      "summary": "Theo thống kê đến ngày 25/12 của một đơn vị lắp đặt. Chưa có nguồn chính thức tổng hợp.",
-      "status": "single",
-      "visual": { "type": "stat", "value": "24/34", "unit": "tỉnh, thành", "caption": "Đã ban hành chính sách (theo Soliq)" },
-      "sources": [ { "name": "Soliq (25/12/2026)", "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi" } ]
+      "visual": {
+        "type": "bars",
+        "title": "Hoàn thuế VAT xuất khẩu pin Trung Quốc",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Trước 4/2026",
+            "value": 9
+          },
+          {
+            "label": "4–12/2026",
+            "value": 6
+          },
+          {
+            "label": "Từ 2027",
+            "value": 0
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ESS News (9/1/2026)",
+          "url": "https://www.ess-news.com/2026/01/09/battery-export-costs-set-to-rise-as-china-cuts-vat-rebates/"
+        },
+        {
+          "name": "Berg: ngày xuất khẩu quyết định mức hoàn thuế",
+          "url": "https://berg-intl.com/insights/chinas-battery-export-rebate-ends-on-1-january-why-the-departure-date-matters"
+        }
+      ]
     },
     {
       "id": "vat-10",
@@ -66,8 +49,152 @@
       "title": "VAT trở lại 10% từ 1/1/2027",
       "summary": "Chính sách giảm 2% thuế giá trị gia tăng hết hạn ngày 31/12/2026. Hàng hóa đang được giảm sẽ chịu 10% từ 1/1/2027. Cần rà lại báo giá và hợp đồng giao hàng sau mốc này.",
       "status": "confirmed",
-      "visual": { "type": "stat", "value": "8% → 10%", "unit": "", "caption": "Áp dụng từ 1/1/2027" },
-      "sources": [ { "name": "Cổng TTĐT Chính phủ (28/12/2026)", "url": "https://xaydungchinhsach.chinhphu.vn/tu-1-1-2027-ket-thuc-chinh-sach-giam-2-thue-gia-tri-gia-tang-119261228121252129.htm" } ]
+      "visual": {
+        "type": "stat",
+        "value": "8% → 10%",
+        "unit": "",
+        "caption": "Áp dụng từ 1/1/2027"
+      },
+      "sources": [
+        {
+          "name": "Cổng TTĐT Chính phủ (28/12/2026)",
+          "url": "https://xaydungchinhsach.chinhphu.vn/tu-1-1-2027-ket-thuc-chinh-sach-giam-2-thue-gia-tri-gia-tang-119261228121252129.htm"
+        }
+      ]
+    },
+    {
+      "id": "cn-thue-tieu-thu",
+      "date": "2026-07-17",
+      "topic": "chinh-sach",
+      "tech": "both",
+      "title": "Trung Quốc đánh thuế tiêu thụ lên pin lưu trữ và tế bào quang điện",
+      "summary": "Pin Li-ion và các loại pin lưu trữ đã chịu thuế tiêu thụ 2% từ 1/9/2026, tăng lên 4% từ 1/9/2027. Tế bào quang điện chịu 2% từ 1/4/2027 và 4% từ 1/4/2028.",
+      "status": "confirmed",
+      "visual": {
+        "type": "bars",
+        "title": "Thuế tiêu thụ (%)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Pin 9/2026",
+            "value": 2
+          },
+          {
+            "label": "Pin 9/2027",
+            "value": 4
+          },
+          {
+            "label": "Cell 4/2027",
+            "value": 2
+          },
+          {
+            "label": "Cell 4/2028",
+            "value": 4
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "pv magazine (17/7/2026)",
+          "url": "https://www.pv-magazine.com/2026/07/17/china-imposes-new-consumption-tax-on-pv-cells-batteries-amid-industry-consolidation-push/"
+        },
+        {
+          "name": "People’s Daily Online (18/7/2026)",
+          "url": "https://en.people.cn/n3/2026/0718/c90000-20479241.html"
+        }
+      ]
+    },
+    {
+      "id": "evn-qd-1382",
+      "date": "2026-12-25",
+      "topic": "chinh-sach",
+      "tech": "pv",
+      "title": "EVN ban hành QĐ 1382 về đấu nối điện mặt trời mái nhà",
+      "summary": "Quyết định ký ngày 18/11/2026, thay QĐ 378, quy định nghiệm thu 8 bước. Áp dụng cho hệ đấu nối trung áp trở lên có bán điện dư và thuộc diện điều khiển của điện lực. Điện lực phối hợp nghiệm thu trong 5 ngày làm việc kể từ khi chủ hệ thống đề nghị.",
+      "status": "confirmed",
+      "visual": {
+        "type": "stat",
+        "value": "5",
+        "unit": "ngày làm việc",
+        "caption": "Thời hạn điện lực phối hợp nghiệm thu"
+      },
+      "sources": [
+        {
+          "name": "Dân trí (25/12/2026)",
+          "url": "https://dantri.com.vn/kinh-doanh/evn-ban-hanh-quy-dinh-moi-ve-ket-noi-dien-mat-troi-mai-nha-20261225145048259.htm"
+        },
+        {
+          "name": "Báo Văn Hóa",
+          "url": "https://baovanhoa.vn/evn-cong-khai-quy-trinh-8-buoc-nghiem-thu-ket-noi-dien-mat-troi-mai-nha-tu-cap-trung-ap.html"
+        }
+      ]
+    },
+    {
+      "id": "ho-tro-tinh",
+      "date": "2026-12-20",
+      "topic": "chinh-sach",
+      "tech": "both",
+      "title": "Nhiều tỉnh hỗ trợ tiền lắp điện mặt trời mái nhà từ 2027",
+      "summary": "Mức phổ biến 2–6 triệu đồng mỗi hộ. Phú Thọ hỗ trợ 7–10,5 triệu đồng cho hệ có lưu trữ giai đoạn 2027–2030 (Nghị quyết 39/2026). Thanh Hóa tới 10 triệu đồng cho hệ 3–10 kWp có pin từ 3 kWh.",
+      "status": "confirmed",
+      "visual": {
+        "type": "bars",
+        "title": "Mức hỗ trợ tối đa mỗi hộ",
+        "unit": " tr",
+        "bars": [
+          {
+            "label": "Phú Thọ (ưu tiên)",
+            "value": 10.5
+          },
+          {
+            "label": "Thanh Hóa",
+            "value": 10
+          },
+          {
+            "label": "Hà Nội",
+            "value": 6
+          },
+          {
+            "label": "Đà Nẵng",
+            "value": 6
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Dân trí (20/12/2026)",
+          "url": "https://dantri.com.vn/kinh-doanh/nhieu-tinh-ho-tro-tien-lap-dien-mat-troi-co-noi-len-toi-10-trieu-dong-20261220172545993.htm"
+        },
+        {
+          "name": "Soliq (trang đơn vị lắp đặt, 25/12)",
+          "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+        },
+        {
+          "name": "Báo Phú Thọ",
+          "url": "https://baophutho.vn/dien-mat-troi-bai-toan-xanh-hoa-tu-cong-so-toi-nha-may-266986.htm"
+        }
+      ]
+    },
+    {
+      "id": "24-34-tinh",
+      "date": "2026-12-25",
+      "topic": "chinh-sach",
+      "tech": "pv",
+      "title": "24/34 tỉnh, thành đã ban hành hỗ trợ cho hộ gia đình",
+      "summary": "Theo thống kê đến ngày 25/12 của một đơn vị lắp đặt. Chưa có nguồn chính thức tổng hợp.",
+      "status": "single",
+      "visual": {
+        "type": "stat",
+        "value": "24/34",
+        "unit": "tỉnh, thành",
+        "caption": "Đã ban hành chính sách (theo Soliq)"
+      },
+      "sources": [
+        {
+          "name": "Soliq (25/12/2026)",
+          "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+        }
+      ]
     },
     {
       "id": "qhd8",
@@ -78,7 +205,12 @@
       "summary": "Cục Điện lực cho biết hồ sơ được làm theo thủ tục rút gọn và dự kiến hoàn thành cuối tháng 12/2026 để xin ý kiến Thủ tướng.",
       "caveat": "Đến ngày phát bản tin chưa thấy thông tin hồ sơ đã được trình.",
       "status": "unconfirmed",
-      "sources": [ { "name": "Công Thương (20/12/2026)", "url": "https://congthuong.vn/cuc-dien-luc-trien-khai-sau-nhom-nhiem-vu-bao-dam-dien-nam-2027-485982.html" } ]
+      "sources": [
+        {
+          "name": "Công Thương (20/12/2026)",
+          "url": "https://congthuong.vn/cuc-dien-luc-trien-khai-sau-nhom-nhiem-vu-bao-dam-dien-nam-2027-485982.html"
+        }
+      ]
     },
     {
       "id": "gia-module",
@@ -88,8 +220,18 @@
       "title": "Giá module TOPCon tại Trung Quốc đi ngang",
       "summary": "Khảo sát tuần 17–23/12 của InfoLink: module TOPCon nội địa trung bình 0,711 NDT/W (khoảng 0,65–0,76), không đổi so với tuần trước.",
       "status": "confirmed",
-      "visual": { "type": "stat", "value": "0,711", "unit": "NDT/W", "caption": "TOPCon nội địa Trung Quốc, trung bình" },
-      "sources": [ { "name": "InfoLink, giá giao ngay PV", "url": "https://www.infolink-group.com/spot-price/" } ]
+      "visual": {
+        "type": "stat",
+        "value": "0,711",
+        "unit": "NDT/W",
+        "caption": "TOPCon nội địa Trung Quốc, trung bình"
+      },
+      "sources": [
+        {
+          "name": "InfoLink, giá giao ngay PV",
+          "url": "https://www.infolink-group.com/spot-price/"
+        }
+      ]
     },
     {
       "id": "gia-cell-lfp",
@@ -99,8 +241,31 @@
       "title": "Cell LFP 314Ah trung bình 0,340 NDT/Wh",
       "summary": "Giá giao ngay tại Trung Quốc đã gồm VAT, khoảng 0,315–0,365 NDT/Wh theo InfoLink ngày 23/12.",
       "status": "confirmed",
-      "visual": { "type": "bars", "title": "Cell LFP 314Ah (NDT/Wh)", "unit": "", "bars": [ { "label": "Thấp", "value": 0.315 }, { "label": "Trung bình", "value": 0.34 }, { "label": "Cao", "value": 0.365 } ] },
-      "sources": [ { "name": "InfoLink, giá giao ngay ESS", "url": "https://infolink-group.com/spot-price-energy-storage" } ]
+      "visual": {
+        "type": "bars",
+        "title": "Cell LFP 314Ah (NDT/Wh)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Thấp",
+            "value": 0.315
+          },
+          {
+            "label": "Trung bình",
+            "value": 0.34
+          },
+          {
+            "label": "Cao",
+            "value": 0.365
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "InfoLink, giá giao ngay ESS",
+          "url": "https://infolink-group.com/spot-price-energy-storage"
+        }
+      ]
     },
     {
       "id": "gialai-3-du-an",
@@ -109,9 +274,32 @@
       "tech": "pv",
       "title": "Gia Lai chấp thuận 3 dự án điện mặt trời hơn 5.000 tỷ đồng",
       "summary": "Ba dự án tại xã Bình Dương được chấp thuận chủ trương đầu tư ngày 18/12, dự kiến khởi công tháng 8/2027.",
-      "status": "confirmed",
-      "visual": { "type": "bars", "title": "Vốn đầu tư (tỷ đồng)", "unit": "", "bars": [ { "label": "Bình An 1", "value": 1561 }, { "label": "Phù Mỹ 1", "value": 1736 }, { "label": "Phù Mỹ 2", "value": 1736 } ] },
-      "sources": [ { "name": "Tuổi Trẻ (18/12/2026)", "url": "https://tuoitre.vn/3-du-an-dien-mat-troi-5000-ti-dong-o-xa-binh-duong-10026121810192014.htm" } ]
+      "status": "single",
+      "visual": {
+        "type": "bars",
+        "title": "Vốn đầu tư (tỷ đồng)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Bình An 1",
+            "value": 1561
+          },
+          {
+            "label": "Phù Mỹ 1",
+            "value": 1736
+          },
+          {
+            "label": "Phù Mỹ 2",
+            "value": 1736
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Tuổi Trẻ (18/12/2026)",
+          "url": "https://tuoitre.vn/3-du-an-dien-mat-troi-5000-ti-dong-o-xa-binh-duong-10026121810192014.htm"
+        }
+      ]
     },
     {
       "id": "sonla-noi",
@@ -122,8 +310,18 @@
       "summary": "Theo tin về chấp thuận chủ trương đầu tư, VinEnergo thực hiện 3 nhà máy 350 MW kèm lưu trữ tổng 105 MW/210 MWh, tổng vốn hơn 22.197 tỷ đồng.",
       "caveat": "Số liệu tổng vốn khác nhau giữa các tài liệu; mốc vận hành chưa thống nhất nên không đưa vào tin.",
       "status": "single",
-      "visual": { "type": "stat", "value": "1.050", "unit": "MW", "caption": "Kèm lưu trữ 105 MW/210 MWh" },
-      "sources": [ { "name": "DNSE (17/12/2026)", "url": "https://www.dnse.com.vn/senses/tin-tuc/vinenergo-rot-22000-ty-dong-lam-dien-mat-troi-tren-ho-son-la-35312628" } ]
+      "visual": {
+        "type": "stat",
+        "value": "1.050",
+        "unit": "MW",
+        "caption": "Kèm lưu trữ 105 MW/210 MWh"
+      },
+      "sources": [
+        {
+          "name": "DNSE (17/12/2026)",
+          "url": "https://www.dnse.com.vn/senses/tin-tuc/vinenergo-rot-22000-ty-dong-lam-dien-mat-troi-tren-ho-son-la-35312628"
+        }
+      ]
     },
     {
       "id": "bess-evnhanoi",
@@ -133,8 +331,35 @@
       "title": "EVNHANOI công bố 3 gói BESS tại trạm 110 kV, hơn 193 tỷ đồng",
       "summary": "Công ty TNHH Nhất Nước trúng 3 gói (Phú Nghĩa, Vân Đình, Tía), tổng 193,141 tỷ đồng, mỗi gói thấp hơn dự toán khoảng 9,8%. Trước đó, EVNNPC đã trao gói BESS.G11 tại Ninh Bình trị giá 206,63 tỷ đồng (tin ngày 29/5/2026).",
       "status": "confirmed",
-      "visual": { "type": "bars", "title": "Giá trúng thầu EVNHANOI (tỷ đồng)", "unit": "", "bars": [ { "label": "Phú Nghĩa", "value": 63.82 }, { "label": "Vân Đình", "value": 64.201 }, { "label": "Tía", "value": 65.12 } ] },
-      "sources": [ { "name": "Báo Đấu thầu (12/12/2026)", "url": "https://baodauthau.vn/cong-ty-tnhh-nhat-nuoc-trung-3-goi-thau-hon-193-ty-dong-lap-dat-bess-tai-evnhanoi-post215407.html" }, { "name": "Báo Đấu thầu về gói Ninh Bình", "url": "https://baodauthau.vn/loat-goi-thau-bess-nang-cao-do-tin-cay-cung-cap-dien-ky-thuat-cong-nghiep-a-chau-trung-lon-post199665.html" } ]
+      "visual": {
+        "type": "bars",
+        "title": "Giá trúng thầu EVNHANOI (tỷ đồng)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Phú Nghĩa",
+            "value": 63.82
+          },
+          {
+            "label": "Vân Đình",
+            "value": 64.201
+          },
+          {
+            "label": "Tía",
+            "value": 65.12
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Báo Đấu thầu (12/12/2026)",
+          "url": "https://baodauthau.vn/cong-ty-tnhh-nhat-nuoc-trung-3-goi-thau-hon-193-ty-dong-lap-dat-bess-tai-evnhanoi-post215407.html"
+        },
+        {
+          "name": "Báo Đấu thầu về gói Ninh Bình",
+          "url": "https://baodauthau.vn/loat-goi-thau-bess-nang-cao-do-tin-cay-cung-cap-dien-ky-thuat-cong-nghiep-a-chau-trung-lon-post199665.html"
+        }
+      ]
     }
   ]
 }

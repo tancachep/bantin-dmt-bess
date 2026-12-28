@@ -5,6 +5,7 @@ Cơ chế, chính sách, thị trường và giá, dự án, sản phẩm mới 
 
 ## Quy tắc biên tập
 - Đọc các file `data/` của 14 ngày gần nhất để không đăng trùng.
+- Thứ tự trong `posts` là thứ tự hiển thị: xếp tin cần hành động gấp (hạn thuế, hạn hồ sơ) lên đầu.
 - Mở từng trang nguồn trước khi viết. Chỉ đưa số liệu đọc được trên trang đó.
 - `status`: `confirmed` = văn bản hoặc cơ quan gốc, hoặc hai nguồn độc lập; `single` = một nguồn thứ cấp; `unconfirmed` = dự kiến, kế hoạch, hoặc chưa kiểm được.
 - Viết lại bằng lời của mình, câu ngắn, tiếng Việt. Không chép đoạn văn, không dùng ảnh báo chí.

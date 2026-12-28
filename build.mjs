@@ -59,7 +59,7 @@ const days = files.map((f) => {
   return day;
 });
 
-const feed = days.slice(0, MAX_DAYS).map((d) => `<section class="day"><h2>Bản tin ngày ${vnDate(d.date)}</h2>${d.note ? `<p class="daynote">${esc(d.note)}</p>` : ''}${[...d.posts].sort((a, b) => b.date.localeCompare(a.date)).map(card).join('\n')}</section>`).join('\n');
+const feed = days.slice(0, MAX_DAYS).map((d) => `<section class="day"><h2>Bản tin ngày ${vnDate(d.date)}</h2>${d.note ? `<p class="daynote">${esc(d.note)}</p>` : ''}${d.posts.map(card).join('\n')}</section>`).join('\n');
 const chips = [['all', 'Tất cả'], ...Object.entries(TOPICS)].map(([k, l], i) => `<button type="button" data-f="${k}" aria-pressed="${i === 0}">${l}</button>`).join('');
 
 mkdirSync('dist', { recursive: true });
