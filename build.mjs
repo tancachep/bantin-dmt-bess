@@ -19,5 +19,6 @@ writeFileSync('data/index.json', JSON.stringify(files.slice(0, MAX_DAYS)) + '\n'
 mkdirSync('dist', { recursive: true });
 writeFileSync('dist/index.html', readFileSync('template.html', 'utf8').replace('<!--CHIPS-->', () => renderChips()).replace('<!--FEED-->', () => renderFeed(days)));
 for (const f of ['style.css', 'app.js', 'render.js']) copyFileSync(f, `dist/${f}`);
+for (const f of readdirSync('icons')) copyFileSync(`icons/${f}`, `dist/${f}`);
 writeFileSync('dist/robots.txt', 'User-agent: *\nDisallow: /\n');
 console.log(`OK: ${days.length} ngày, ${days[0].posts.length} tin ngày ${days[0].date}`);
