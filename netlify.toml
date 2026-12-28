@@ -1,6 +1,8 @@
 [build]
   command = "node build.mjs"
   publish = "dist"
+  # Chỉ có dữ liệu hoặc tài liệu thay đổi thì bỏ qua build (trang tự đọc dữ liệu từ GitHub), đỡ tốn tín dụng.
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)data' ':(exclude)*.md'"
 
 [build.environment]
   NODE_VERSION = "22"

@@ -15,7 +15,7 @@ Cơ chế, chính sách, thị trường và giá, dự án, sản phẩm mới 
 ## Đầu ra
 - Ghi `"checkedAt": "HH:MM"` (giờ Việt Nam lúc chạy) ở cấp ngoài cùng của file.
 - Nếu file của hôm nay đã có: giữ nguyên tin cũ, chỉ thêm tin mới, cập nhật `checkedAt`.
-- Chỉ tạo hoặc sửa đúng một file `data/YYYY-MM-DD.json`, cấu trúc như file đã có trong `data/`.
+- Chỉ tạo hoặc sửa đúng một file `data/YYYY-MM-DD.json`, cấu trúc như file đã có trong `data/`. `data/index.json` do `node build.mjs` tự ghi: không sửa tay, nhưng phải commit cùng.
 - `topic`: chinh-sach | thi-truong | du-an | san-pham. `tech`: pv | bess | both. `date` của tin là ngày sự kiện hoặc ngày đăng nguồn.
 - `visual` (không bắt buộc): `bars` hoặc `stat`, chỉ dùng số có trong nguồn.
 - Chạy `node build.mjs`. Lỗi thì sửa dữ liệu rồi chạy lại. Không sửa `build.mjs`, giao diện hay file khác.
