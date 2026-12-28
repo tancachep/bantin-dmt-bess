@@ -20,6 +20,10 @@ Cơ chế, chính sách, thị trường và giá, dự án, sản phẩm mới 
 - `visual` (không bắt buộc): `bars` hoặc `stat`, chỉ dùng số có trong nguồn.
 - Chạy `node build.mjs`. Lỗi thì sửa dữ liệu rồi chạy lại. Không sửa `build.mjs`, giao diện hay file khác.
 
+## Khi không mở được trang nguồn
+- Một trang hỏng thì thử nguồn khác, không dừng cả lần chạy.
+- `note` hiện trên trang công khai: chỉ ghi một câu thường như "Hôm nay chưa cập nhật được tin mới." Không ghi tên lỗi, tên máy chủ hay cấu hình. Chi tiết lỗi chỉ báo trong câu trả lời cuối.
+
 ## Đẩy lên
 ```
 git config user.name "Ban Tin Bot"
