@@ -65,3 +65,16 @@ figcaption{font-size:12px;color:var(--muted);margin-top:4px}
 .note{color:var(--muted)}
 footer.site{background:var(--green);color:#fff;font-size:13px;padding:6px 0}
 .lead .thumb{aspect-ratio:16/9}
+/* Nhiều thiết bị */
+#search input{font-size:16px}
+#search button{min-height:40px}
+body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.masthead .wrap,.menu .wrap,.dateline,.page,footer.site .wrap{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+@media(max-width:639px){
+  .menu .wrap{flex-wrap:wrap;overflow:visible;padding-left:0;padding-right:0}
+  .menu a{flex:1 0 auto;text-align:center;font-size:12px;padding:11px 10px;border-bottom:1px solid #ffffff33}
+  .menu{position:static}
+  #search{flex:1 1 100%}
+}
+@media(max-height:500px){.menu{position:static}.lead .thumb{max-width:90vh;margin:0 auto}}
+@media(max-width:359px){.quad{grid-template-columns:minmax(0,1fr)}.item{grid-template-columns:88px minmax(0,1fr)}}
