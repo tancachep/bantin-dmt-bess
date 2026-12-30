@@ -8,23 +8,23 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
+<header class="masthead">
 <div class="wrap">
-<h1><span class="logo" aria-hidden="true"></span>Bản tin ĐMT &amp; BESS</h1>
-<p>Cơ chế, thị trường và sản phẩm mới, mỗi sáng 07:40</p>
-<nav class="chips" aria-label="Lọc theo chủ đề"><!--CHIPS--></nav>
+<a class="brand" href="#/"><img src="apple-touch-icon.png" alt="Tấn Solar" width="56" height="56"><span><strong>Bản tin ĐMT &amp; BESS</strong><small>Tấn Solar · Điện mặt trời và lưu trữ năng lượng</small></span></a>
+<form id="search" role="search"><input type="search" name="q" placeholder="Nhập từ khoá tìm kiếm" aria-label="Tìm tin"><button>Tìm</button></form>
 </div>
 </header>
-<main class="wrap">
-<p class="empty" hidden>Chưa có tin thuộc chủ đề này.</p>
-<div id="feed"><!--FEED--></div>
-<p class="foot">Tin do trợ lý AI tổng hợp và tóm tắt từ nguồn công khai, có thể còn sai sót. Hãy mở nguồn gốc trước khi quyết định.</p>
-</main>
+<nav class="menu" aria-label="Chuyên mục"><div class="wrap"><!--NAV--></div></nav>
+<p class="wrap dateline"><!--DATE--></p>
+<div class="wrap page">
+<main id="main"><!--MAIN--></main>
+<aside id="side"><!--SIDE--></aside>
+</div>
+<footer class="site"><p class="wrap">Tin do trợ lý AI tổng hợp và tóm tắt từ nguồn công khai, có thể còn sai sót. Hãy mở nguồn gốc trước khi quyết định. Hình trong bài là hình minh hoạ.</p></footer>
+<script type="application/json" id="du-lieu"><!--DATA--></script>
 <script type="module" src="app.js"></script>
 </body>
 </html>

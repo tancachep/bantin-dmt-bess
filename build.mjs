@@ -1,6 +1,6 @@
 // Kiểm tra data/*.json, ghi data/index.json và dựng dist/. Dữ liệu sai thì dừng với mã lỗi.
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
-import { check, renderFeed, renderChips, MAX_DAYS } from './render.js';
+import { check, renderMain, renderSide, renderDateline, renderNav, MAX_DAYS } from './render.js';
 
 const fail = (msg) => { console.error('LỖI DỮ LIỆU: ' + msg); process.exit(1); };
 const files = readdirSync('data').filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().reverse();
@@ -17,8 +17,10 @@ const days = files.map((f) => {
 writeFileSync('data/index.json', JSON.stringify(files.slice(0, MAX_DAYS)) + '\n');
 
 mkdirSync('dist', { recursive: true });
-writeFileSync('dist/index.html', readFileSync('template.html', 'utf8').replace('<!--CHIPS-->', () => renderChips()).replace('<!--FEED-->', () => renderFeed(days)));
-for (const f of ['style.css', 'app.js', 'render.js']) copyFileSync(f, `dist/${f}`);
+const recent = days.slice(0, MAX_DAYS);
+const parts = { NAV: renderNav(), DATE: renderDateline(recent), MAIN: renderMain(recent), SIDE: renderSide(recent), DATA: JSON.stringify(recent).replaceAll('<', '\\u003c') };
+writeFileSync('dist/index.html', readFileSync('template.html', 'utf8').replace(/<!--(NAV|DATE|MAIN|SIDE|DATA)-->/g, (_, k) => parts[k]));
+for (const f of ['style.css', 'app.js', 'render.js', 'art.js']) copyFileSync(f, `dist/${f}`);
 for (const f of readdirSync('icons')) copyFileSync(`icons/${f}`, `dist/${f}`);
 writeFileSync('dist/robots.txt', 'User-agent: *\nDisallow: /\n');
 console.log(`OK: ${days.length} ngày, ${days[0].posts.length} tin ngày ${days[0].date}`);

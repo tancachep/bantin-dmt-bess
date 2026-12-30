@@ -3,6 +3,7 @@ const TOPICS = { 'chinh-sach': 'Chính sách', 'thi-truong': 'Thị trường/gi
 const TECH = { pv: 'ĐMT', bess: 'BESS', both: 'ĐMT & BESS' };
 const STATUS = { confirmed: ['đã xác nhận', 'ok'], single: ['một nguồn', 'one'], unconfirmed: ['chưa xác nhận', 'none'] };
 export const MAX_DAYS = 30;
+import { art } from './art.js';
 
 const fail = (msg) => { throw new Error(msg); };
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -43,10 +44,75 @@ function visual(v, tech) {
   return `<figure class="bars ${tone}"><figcaption>${esc(v.title || '')}</figcaption>${rows}</figure>`;
 }
 
-const card = (p) => `<article class="card" data-topic="${p.topic}">
-<header><span class="av ${p.tech}" aria-hidden="true">${p.tech === 'pv' ? '☀' : p.tech === 'bess' ? '▮' : '⚡'}</span><div><b>${TOPICS[p.topic]} · ${TECH[p.tech]}</b><time datetime="${p.date}">${vnDate(p.date)}</time></div><span class="st ${STATUS[p.status][1]}">${STATUS[p.status][0]}</span></header>
-<h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p>${p.caveat ? `<p class="caveat"><b>Lưu ý:</b> ${esc(p.caveat)}</p>` : ''}${visual(p.visual, p.tech)}
-<footer>Nguồn: ${p.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a>`).join(' · ')}</footer></article>`;
+const link = (p) => `#/bai/${p.day}/${p.id}`;
+const badge = (p) => `<span class="st ${STATUS[p.status][1]}">${STATUS[p.status][0]}</span>`;
+const meta = (p) => `<div class="meta"><time datetime="${p.date}">${vnDate(p.date)}</time> · ${TECH[p.tech]} ${badge(p)}</div>`;
+const title = (p, tag = 'h3') => `<${tag}><a href="${link(p)}">${esc(p.title)}</a></${tag}>`;
+const thumb = (p) => `<a class="thumb" href="${link(p)}" tabindex="-1" aria-hidden="true">${art(p)}</a>`;
+const head = (text, href) => `<h2 class="sec">${href ? `<a href="${href}">${esc(text)} »</a>` : esc(text)}</h2>`;
+const item = (p) => `<article class="item">${thumb(p)}<div>${title(p)}${meta(p)}<p>${esc(p.summary)}</p></div></article>`;
 
-export const renderFeed = (days) => days.slice(0, MAX_DAYS).map((d) => `<section class="day"><h2>Bản tin ngày ${vnDate(d.date)}${d.checkedAt ? ` · cập nhật ${esc(d.checkedAt)}` : ''}</h2>${d.note ? `<p class="daynote">${esc(d.note)}</p>` : ''}${d.posts.map(card).join('\n')}</section>`).join('\n');
-export const renderChips = () => [['all', 'Tất cả'], ...Object.entries(TOPICS)].map(([k, l], i) => `<button type="button" data-f="${k}" aria-pressed="${i === 0}">${l}</button>`).join('');
+// Gộp các ngày thành một danh sách tin, mới nhất trước, giữ thứ tự biên tập trong từng ngày.
+export const flatten = (days) => days.slice(0, MAX_DAYS).flatMap((d) => d.posts.map((p) => ({ ...p, day: d.date })));
+
+function home(posts) {
+  if (!posts.length) return '<p class="note">Chưa có tin.</p>';
+  const [lead, ...rest] = posts;
+  const top = rest.slice(0, 4);
+  const sections = Object.entries(TOPICS).map(([key, name]) => {
+    const [first, ...more] = posts.filter((p) => p.topic === key);
+    if (!first) return '';
+    return `<section class="block">${head(name, `#/muc/${key}`)}${title(first)}<div class="split"><div>${thumb(first)}${meta(first)}</div>
+<ul>${more.slice(0, 4).map((p) => `<li><a href="${link(p)}">${esc(p.title)}</a></li>`).join('') || `<li class="plain">${esc(first.summary)}</li>`}</ul></div></section>`;
+  }).join('');
+  return `<section class="lead">${head('Tin nổi bật')}${thumb(lead)}${title(lead)}${meta(lead)}<p>${esc(lead.summary)} <a href="${link(lead)}">Xem tiếp</a></p></section>
+<section class="quad">${top.map((p) => `<article>${thumb(p)}${title(p)}</article>`).join('')}</section>${sections}`;
+}
+
+const sources = (p) => `<ul class="src">${p.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a></li>`).join('')}</ul>`;
+
+function article(posts, day, id) {
+  const p = posts.find((x) => x.day === day && x.id === id);
+  if (!p) return '<p class="note">Không tìm thấy bài này. <a href="#/">Về trang chủ</a></p>';
+  const related = posts.filter((x) => x.topic === p.topic && x !== p).slice(0, 4);
+  return `<article class="full">${head(TOPICS[p.topic], `#/muc/${p.topic}`)}<h1>${esc(p.title)}</h1>${meta(p)}
+<p class="sapo">${esc(p.summary)}</p><figure class="cover">${art(p)}<figcaption>Hình minh hoạ, không phải ảnh hiện trường.</figcaption></figure>
+${visual(p.visual, p.tech)}${p.caveat ? `<p class="caveat"><b>Lưu ý:</b> ${esc(p.caveat)}</p>` : ''}<h4>Nguồn</h4>${sources(p)}</article>
+${related.length ? `<section class="block">${head('Tin cùng chuyên mục')}${related.map(item).join('')}</section>` : ''}`;
+}
+
+const fold = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
+
+export function renderMain(days, hash = '') {
+  const posts = flatten(days);
+  const [, kind, a, b] = hash.split('/');
+  if (kind === 'bai') return article(posts, a, b);
+  if (kind === 'muc' && TOPICS[a]) {
+    const list = posts.filter((p) => p.topic === a);
+    return `${head(TOPICS[a])}${list.map(item).join('') || '<p class="note">Chưa có tin thuộc chuyên mục này.</p>'}`;
+  }
+  if (kind === 'tim') {
+    let q = '';
+    try { q = decodeURIComponent(a || ''); } catch { /* địa chỉ gõ tay sai mã */ }
+    const list = posts.filter((p) => fold(`${p.title} ${p.summary}`).includes(fold(q)));
+    return `${head(`Kết quả tìm: ${q}`)}${list.map(item).join('') || '<p class="note">Không có tin phù hợp.</p>'}`;
+  }
+  return home(posts);
+}
+
+export function renderSide(days) {
+  const posts = flatten(days);
+  const stats = posts.filter((p) => p.visual?.type === 'stat').slice(0, 4);
+  return `<section>${head('Tin mới nhất')}<ul class="latest">${posts.slice(0, 6).map((p) => `<li><a href="${link(p)}">${esc(p.title)}</a><time>${vnDate(p.date)}</time></li>`).join('')}</ul></section>
+${stats.length ? `<section>${head('Con số đáng chú ý')}${stats.map((p) => `<a class="num" href="${link(p)}"><strong>${esc(p.visual.value)} ${esc(p.visual.unit || '')}</strong><span>${esc(p.visual.caption || p.title)}</span></a>`).join('')}</section>` : ''}
+<section>${head('Cách đọc nhãn')}<p class="legend"><span class="st ok">đã xác nhận</span> Văn bản gốc hoặc hai nguồn độc lập.</p><p class="legend"><span class="st one">một nguồn</span> Mới có một nguồn thứ cấp.</p><p class="legend"><span class="st none">chưa xác nhận</span> Dự kiến hoặc chưa kiểm được.</p></section>`;
+}
+
+export function renderDateline(days) {
+  const d = days[0];
+  const [y, m, n] = d.date.split('-').map(Number);
+  const thu = ['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'][new Date(Date.UTC(y, m - 1, n)).getUTCDay()];
+  return `${thu} ${vnDate(d.date)}${d.checkedAt ? ` · cập nhật ${esc(d.checkedAt)}` : ''}${d.note ? ` · ${esc(d.note)}` : ''}`;
+}
+
+export const renderNav = () => [['', 'Trang chủ'], ...Object.entries(TOPICS)].map(([k, l]) => `<a href="#/${k ? `muc/${k}` : ''}">${l}</a>`).join('');
