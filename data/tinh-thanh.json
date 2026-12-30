@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-30",
+ "posts": [
+  {
+   "id": "bacninh-bess-80mw-2027",
+   "province": "Bắc Ninh",
+   "date": "2026-12-29",
+   "topic": "du-an",
+   "tech": "both",
+   "title": "Điện lực Bắc Ninh dự kiến nâng BESS lên 80 MW vào cuối quý I/2027",
+   "summary": "Lãnh đạo Điện lực Bắc Ninh cho biết đã triển khai 15 MW BESS ở giai đoạn 1 và 2. Tỉnh hiện có hơn 300 MW điện mặt trời mái nhà và dự kiến thêm gần 300 MW trong năm 2027.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Vietnam.vn (29/12/2026)",
+     "url": "https://www.vietnam.vn/phat-trien-dien-mat-troi-tu-san-tu-tieu-o-mien-bac"
+    }
+   ],
+   "caveat": "Báo Công Thương ngày 24/11/2026 nêu 35 MW/70 MWh đã vận hành, khác con số 15 MW này."
+  },
+  {
+   "id": "laocai-nq-ho-ngoai-luoi",
+   "province": "Lào Cai",
+   "date": "2026-12-29",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Lào Cai thông qua hỗ trợ hệ điện mặt trời kèm lưu trữ cho hộ chưa có điện lưới",
+   "summary": "HĐND tỉnh thông qua nghị quyết ngày 29/12 cho giai đoạn 2027-2030. Tỉnh cấp bằng hiện vật một hệ độc lập không nối lưới, giá trị không quá 50 triệu đồng mỗi hộ.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Báo Lào Cai (29/12/2026)",
+     "url": "https://baolaocai.vn/hdnd-tinh-lao-cai-khoa-xvii-thong-qua-8-nghi-quyet-tai-ky-hop-thu-12-post918828.html"
+    },
+    {
+     "name": "TTXVN - Chính sách và Cuộc sống (29/12/2026)",
+     "url": "https://chinhsachcuocsong.vnanet.vn/lao-cai-ho-tro-nguoi-dan-vung-cao-lap-dat-dien-mat-troi/105982.html"
+    }
+   ]
+  },
+  {
+   "id": "laocai-gan-30mw-tu-san-xuat",
+   "province": "Lào Cai",
+   "date": "2026-12-29",
+   "topic": "thi-truong",
+   "tech": "pv",
+   "title": "Điện mặt trời tự sản xuất, tự tiêu thụ tại Lào Cai tăng lên gần 30 MW",
+   "summary": "Giám đốc Điện lực Lào Cai cho biết năm 2025 mới khoảng 2-3 MW và dự kiến sẽ tăng lên khoảng 115 MW. Vùng cao như Sa Pa, Bắc Hà bức xạ kém, vùng thấp thuận lợi hơn.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Vietnam.vn (29/12/2026)",
+     "url": "https://www.vietnam.vn/phat-trien-dien-mat-troi-tu-san-tu-tieu-o-mien-bac"
+    }
+   ]
+  },
+  {
+   "id": "khanhhoa-hacom-solar-gd2",
+   "province": "Khánh Hòa",
+   "date": "2026-12-28",
+   "topic": "du-an",
+   "tech": "pv",
+   "title": "Hacom Solar đạt yêu cầu dự án điện mặt trời 50 MW tại Thuận Nam",
+   "summary": "Sở Công Thương công bố kết quả mời quan tâm; Hacom Solar là nhà đầu tư duy nhất đăng ký và đáp ứng. Dự án vốn 963 tỷ đồng, dùng khoảng 64 ha đất.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Báo Đấu thầu (30/12/2026)",
+     "url": "https://baodauthau.vn/hacom-solar-dap-ung-nang-luc-thuc-hien-du-an-dien-mat-troi-hon-960-ty-dong-post216930.html"
+    }
+   ]
+  },
+  {
+   "id": "danang-arbin-nha-may-bess",
+   "province": "Đà Nẵng",
+   "date": "2026-12-26",
+   "topic": "du-an",
+   "tech": "bess",
+   "title": "Đà Nẵng động thổ nhà máy pin lưu trữ Arbin Energy 117 triệu USD",
+   "summary": "Doanh nghiệp vốn Mỹ động thổ nhà máy tại Khu công nghệ cao Đà Nẵng, vốn hơn 3.050 tỷ đồng. Công suất thiết kế BESS là 5 GWh/năm. Nhà xưởng đầu tiên dự kiến chạy quý 3/2028.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ (26/12/2026)",
+     "url": "https://tuoitre.vn/dong-tho-nha-may-pin-va-luu-tru-nang-luong-117-trieu-usd-tai-da-nang-10026122616091522.htm"
+    }
+   ]
+  },
+  {
+   "id": "thainguyen-72mwp-mai-nha",
+   "province": "Thái Nguyên",
+   "date": "2026-12-24",
+   "topic": "thi-truong",
+   "tech": "pv",
+   "title": "Điện mặt trời mái nhà tại Thái Nguyên đạt khoảng 72,8 MWp",
+   "summary": "Điện lực Thái Nguyên cho biết đến cuối năm 2026 có 2.162 hệ tự sản xuất, tự tiêu thụ. Con số năm 2025 là 19,8 MWp.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Tạp chí Công Thương (24/12/2026)",
+     "url": "https://tapchicongthuong.vn/dien-luc-thai-nguyen--thap-sang-niem-tin--khoi-nguon-khat-vong-phat-trien-576711.htm"
+    }
+   ]
+  },
+  {
+   "id": "laocai-yen-binh-500mw",
+   "province": "Lào Cai",
+   "date": "2026-12-24",
+   "topic": "du-an",
+   "tech": "pv",
+   "title": "Lào Cai dự kiến chấp thuận dự án điện mặt trời Yên Bình 500 MW",
+   "summary": "Tỉnh dự kiến chấp thuận chủ trương đầu tư trong tháng 12/2026. Tỉnh có 16 dự án điện mặt trời tập trung trong danh mục, tổng 1.761 MW.",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "name": "Báo Lào Cai (24/12/2026)",
+     "url": "https://baolaocai.vn/day-nhanh-tien-do-cac-cong-trinh-nguon-dien-va-luoi-dien-trong-diem-post918402.html"
+    }
+   ],
+   "caveat": "Chưa thấy quyết định chấp thuận."
+  },
+  {
+   "id": "lamdong-khoi-dong-187mw-noi",
+   "province": "Lâm Đồng",
+   "date": "2026-12-24",
+   "topic": "du-an",
+   "tech": "both",
+   "title": "Lâm Đồng khởi động hai dự án điện mặt trời nổi 187 MW kèm BESS",
+   "summary": "Dự án trên hồ Buôn Kuốp (87 MW) và Srêpốk 3 (100 MWac) đều có BESS 10 MW/20 MWh, tổng vốn khoảng 4.383 tỷ đồng. Liên doanh của EVNGENCO3 và VDC triển khai. Mục tiêu vận hành trong năm 2028.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Công Thương (24/12/2026)",
+     "url": "https://congthuong.vn/lam-dong-khoi-dong-hai-du-an-dien-mat-troi-noi-tong-cong-suat-187-mw-486577.html"
+    }
+   ]
+  },
+  {
+   "id": "ninhbinh-nq48-ho-tro",
+   "province": "Ninh Bình",
+   "date": "2026-12-23",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Ninh Bình hỗ trợ tối đa 6 triệu đồng mỗi nhà, có quy trình giải quyết 10 ngày",
+   "summary": "Nghị quyết 48/2026 ngày 4/12 hỗ trợ 1 triệu đồng/kWp và 1 triệu đồng/kWh pin, mỗi phần tối đa 3 triệu đồng, hiệu lực từ 14/12. UBND tỉnh đã duyệt quy trình cấp xã, nộp trực tuyến, xử lý trong 10 ngày làm việc.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Vietnam.vn (23/12/2026)",
+     "url": "https://www.vietnam.vn/ninh-binh-phe-duyet-quy-trinh-noi-bo-giai-quyet-thu-tuc-ho-tro-lap-dat-dien-mat-troi-mai-nha-thuoc-tham-quyen-cap-xa"
+    },
+    {
+     "name": "SOLIQ (cập nhật 25/12/2026)",
+     "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+    }
+   ]
+  },
+  {
+   "id": "daklak-quy-dinh-khuyen-khich",
+   "province": "Đắk Lắk",
+   "date": "2026-12-23",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Đắk Lắk thông qua dự thảo quy định khuyến khích điện mặt trời mái nhà và lưu trữ",
+   "summary": "UBND tỉnh thông qua dự thảo tại Nghị quyết 1108/NQ-UBND. Nội dung khuyến khích hộ dân, doanh nghiệp lắp theo nhu cầu, kết hợp lưu trữ, và tính đến lắp trên tài sản công.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Sở Công Thương Đắk Lắk (29/12/2026)",
+     "url": "https://socongthuong.daklak.gov.vn/vi/news/nang-luong/dak-lak-thong-qua-quy-dinh-khuyen-khich-phat-trien-dien-mat-troi-mai-nha-tu-san-xuat-tu-tieu-thu-va-he-thong-luu-tru-dien-6716.html"
+    }
+   ],
+   "caveat": "Quyết định chính thức còn chờ lãnh đạo UBND tỉnh ký ban hành."
+  },
+  {
+   "id": "bacninh-de-xuat-thi-diem-mai-xuong",
+   "province": "Bắc Ninh",
+   "date": "2026-12-21",
+   "topic": "chinh-sach",
+   "tech": "pv",
+   "title": "Bắc Ninh xin thí điểm cơ chế mới cho điện mặt trời mái nhà xưởng",
+   "summary": "Phó Chủ tịch UBND thành phố nêu tiềm năng khoảng 9.000 MW trên 63 triệu m2 mái tại các khu công nghiệp, trong đó khoảng 1.000 MW có thể đầu tư ngay. Vướng mắc là ngân hàng chưa nhận hợp đồng mua bán điện làm bảo đảm và quy định thuê mái bán điện chưa rõ.",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "name": "Công Thương (21/12/2026)",
+     "url": "https://congthuong.vn/bac-ninh-de-xuat-5-giai-phap-thao-go-diem-nghen-phat-trien-cong-nghiep-486092.html"
+    },
+    {
+     "name": "Môi Trường (22/12/2026)",
+     "url": "https://moitruong.net.vn/tiem-nang-9-000-mw-dien-mat-troi-tu-mai-nha-xuong-tai-bac-ninh-105631.html"
+    }
+   ],
+   "caveat": "Mới là đề xuất, chưa được chấp thuận."
+  },
+  {
+   "id": "nghean-ke-hoach-cong-so",
+   "province": "Nghệ An",
+   "date": "2026-12-21",
+   "topic": "chinh-sach",
+   "tech": "pv",
+   "title": "Nghệ An đặt mục tiêu 50% cơ sở công lập có điện mặt trời mái nhà",
+   "summary": "UBND tỉnh ban hành kế hoạch giai đoạn 2027-2030 cho công sở, trường học, bệnh viện và cơ sở công lập. Mục tiêu đến 2030 là ít nhất 50% cơ sở được lắp. Mức 20 kW/cơ sở chỉ dùng để tính chỉ tiêu, không bắt buộc.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Vietnam.vn (21/12/2026)",
+     "url": "https://www.vietnam.vn/nghe-an-phan-dau-it-nhat-50-co-so-cong-lap-lap-dien-mat-troi-mai-nha-tu-san-xuat-tu-tieu-thu"
+    }
+   ]
+  },
+  {
+   "id": "gialai-plei-tho-ga-2",
+   "province": "Gia Lai",
+   "date": "2026-12-20",
+   "topic": "du-an",
+   "tech": "both",
+   "title": "Gia Lai động thổ điện mặt trời nổi Plei Thơ Ga 2 kèm pin lưu trữ",
+   "summary": "Nhà máy đặt tại hồ Plei Thơ Ga, công suất 20 MW (25 MWp), vốn khoảng 450 tỷ đồng. Dự kiến vận hành tháng 8/2027, sản lượng gần 38 triệu kWh/năm.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Công Thương (20/12/2026)",
+     "url": "https://congthuong.vn/gia-lai-dong-tho-nha-may-dien-mat-troi-noi-ket-hop-pin-luu-tru-von-450-ty-dong-485936.html"
+    }
+   ]
+  },
+  {
+   "id": "hungyen-nq44-ho-tro",
+   "province": "Hưng Yên",
+   "date": "2026-12-18",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Hưng Yên hỗ trợ tối đa 6 triệu đồng mỗi nhà và công bố thủ tục nhận tiền",
+   "summary": "Nghị quyết 44/2026 ngày 4/12 hỗ trợ 1 triệu đồng/kWp và 1 triệu đồng/kWh pin, mỗi phần tối đa 3 triệu đồng. Quyết định 3956 ngày 18/12 công bố thủ tục, áp dụng từ 1/1/2027. Pin phải từ 2 kWh.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Luật Quang Huy (24/12/2026)",
+     "url": "https://luatquanghuy.vn/van-ban-phap-luat-moi/dien-mat-troi-mai-nha-hung-yen-ho-tro-toi-6-trieu-ho-tu-2027/"
+    },
+    {
+     "name": "SOLIQ (cập nhật 25/12/2026)",
+     "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+    }
+   ]
+  },
+  {
+   "id": "quangtri-hoi-nghi-dmtmn",
+   "province": "Quảng Trị",
+   "date": "2026-12-18",
+   "topic": "chinh-sach",
+   "tech": "pv",
+   "title": "Quảng Trị hướng dẫn doanh nghiệp phát triển điện mặt trời mái nhà",
+   "summary": "Sở Công Thương tổ chức hội nghị với hơn 60 đại biểu doanh nghiệp. Nội dung gồm kế hoạch của tỉnh, đấu nối, an toàn điện, phòng cháy và thu gom pin sau sử dụng.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Vietnam.vn (18/12/2026)",
+     "url": "https://www.vietnam.vn/huong-dan-phat-trien-dien-mat-troi-mai-nha-tren-dia-ban-tinh-quang-tri"
+    }
+   ]
+  },
+  {
+   "id": "laichau-366-khach-hang",
+   "province": "Lai Châu",
+   "date": "2026-12-17",
+   "topic": "thi-truong",
+   "tech": "pv",
+   "title": "Lai Châu có 366 khách hàng lắp điện mặt trời mái nhà, khoảng 3 MW",
+   "summary": "Trong số này 361 khách hàng dùng điện tại chỗ, 5 khách hàng phát điện lên lưới.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Vietnam.vn (17/12/2026)",
+     "url": "https://www.vietnam.vn/toan-tinh-hien-co-366-khach-hang-lap-dat-he-thong-dien-mat-troi-mai-nha"
+    }
+   ]
+  },
+  {
+   "id": "khanhhoa-bac-ai-1",
+   "province": "Khánh Hòa",
+   "date": "2026-12-17",
+   "topic": "du-an",
+   "tech": "both",
+   "title": "Khánh Hòa chấp thuận điện mặt trời Bác Ái 1 hơn 2.800 tỷ đồng",
+   "summary": "UBND tỉnh chấp thuận chủ trương đầu tư dự án, dùng khoảng 150,37 ha đất. Dự án phải có pin lưu trữ tối thiểu 10% công suất, tích trong 2 giờ. Dự kiến vận hành quý 4/2028.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "BNEWS/TTXVN (17/12/2026)",
+     "url": "https://bnews.vn/khanh-hoa-chap-thuan-chu-truong-dau-tu-nha-may-dien-mat-troi-hon-2-800-ty-dong/467476.html"
+    }
+   ]
+  },
+  {
+   "id": "bacninh-382mw-mai-nha",
+   "province": "Bắc Ninh",
+   "date": "2026-12-16",
+   "topic": "thi-truong",
+   "tech": "pv",
+   "title": "Bắc Ninh có hơn 2.630 nguồn điện mặt trời mái nhà đăng ký, khoảng 382 MW",
+   "summary": "Số liệu do Sở Công Thương Bắc Ninh cung cấp. Đây là công suất đăng ký phát triển, không phải toàn bộ đã vận hành.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Vietnam.vn (16/12/2026)",
+     "url": "https://www.vietnam.vn/bac-ninh-hon-2-6-nghin-nguon-dien-mat-troi-mai-nha-da-dua-vao-van-hanh"
+    }
+   ]
+  },
+  {
+   "id": "thainguyen-bacninh-bess-g06",
+   "province": "Thái Nguyên",
+   "date": "2026-12-16",
+   "topic": "du-an",
+   "tech": "bess",
+   "title": "Chint trúng gói BESS 288 tỷ đồng cho trạm 110 kV Bắc Ninh, Thái Nguyên",
+   "summary": "EVNNPC duyệt kết quả ngày 16/12 cho gói cung cấp và lắp đặt BESS. Giá trúng 288,28 tỷ đồng so với dự toán 314,14 tỷ đồng, thời gian thực hiện 120 ngày.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Báo Đấu Thầu (22/12/2026)",
+     "url": "https://baodauthau.vn/tang-toc-lua-chon-nha-thau-thuc-hien-goi-thau-bess-post216203.html"
+    }
+   ],
+   "caveat": "Gói thầu dùng chung cho Bắc Ninh và Thái Nguyên."
+  },
+  {
+   "id": "hatinh-hien-trang-t11",
+   "province": "Hà Tĩnh",
+   "date": "2026-12-16",
+   "topic": "thi-truong",
+   "tech": "both",
+   "title": "Hà Tĩnh mới đạt 28,6% chỉ tiêu điện mặt trời mái nhà",
+   "summary": "Đến tháng 11/2026, tỉnh có 1.437 hệ thống đang chạy, tổng 204,25 MWp và 64,09 MWh lưu trữ. Phần tính vào chỉ tiêu 313 MW giai đoạn 2026-2030 đạt khoảng 89,5 MW.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Doanh nghiệp và Hội nhập (16/12/2026)",
+     "url": "https://doanhnghiephoinhap.vn/ha-tinh-moi-khai-thac-286-chi-tieu-dien-mat-troi-mai-nha-du-dia-phat-trien-con-lon-156888.html"
+    }
+   ]
+  },
+  {
+   "id": "sonla-nq61-ho-tro",
+   "province": "Sơn La",
+   "date": "2026-12-15",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Sơn La hỗ trợ tối đa 5 triệu đồng mỗi nhà lắp điện mặt trời và lưu trữ",
+   "summary": "Nghị quyết 61/2026 hỗ trợ 500.000 đồng/kW inverter và 500.000 đồng/kWh pin, mỗi phần tối đa 2,5 triệu đồng, từ 2027 đến hết 2030. Tỉnh không hỗ trợ pin độc lập không đi kèm điện mặt trời.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Công Lý (15/12/2026)",
+     "url": "https://congly.vn/son-la-ho-tro-toi-da-5-trieu-dong-moi-ho-lap-dien-mat-troi-mai-nha-552166.html"
+    },
+    {
+     "name": "SOLIQ (cập nhật 25/12/2026)",
+     "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+    }
+   ]
+  },
+  {
+   "id": "thanhhoa-nq-ho-tro-10-trieu",
+   "province": "Thanh Hóa",
+   "date": "2026-12-15",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Thanh Hóa hỗ trợ hộ lắp điện mặt trời có lưu trữ tối đa 10 triệu đồng",
+   "summary": "Ngày 15/12, HĐND tỉnh thông qua nghị quyết hỗ trợ 1 triệu đồng/kWp, tối đa 10 triệu đồng/hộ. Hệ thống phải từ 3 đến 10 kWp và có lưu trữ từ 3 kWh. Hộ nhận tiền phải duy trì vận hành ít nhất 5 năm.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Công Thương (15/12/2026)",
+     "url": "https://congthuong.vn/thanh-hoa-ho-tro-toi-da-10-trieu-ho-dan-lap-dien-mat-troi-mai-nha-485246.html"
+    },
+    {
+     "name": "Dân trí (16/12/2026)",
+     "url": "https://dantri.com.vn/kinh-doanh/thanh-hoa-ho-tro-toi-da-10-trieu-dongho-dan-lap-dien-mat-troi-mai-nha-20261215212528866.htm"
+    }
+   ]
+  },
+  {
+   "id": "hanoi-trien-khai-nq100",
+   "province": "Hà Nội",
+   "date": "2026-12-14",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Hà Nội giao xã, phường chỉ tiêu hỗ trợ hộ lắp điện mặt trời mái nhà",
+   "summary": "UBND thành phố ban hành Công văn 6996/UBND-KT ngày 14/12 để thực hiện Nghị quyết 100/2026. Mỗi xã, phường phấn đấu hỗ trợ ít nhất 60 hộ trong 2026-2027 và 50 hộ mỗi năm từ 2028 đến 2030.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Soha (16/12/2026)",
+     "url": "https://soha.vn/ha-noi-trien-khai-chinh-sach-ho-tro-lap-dat-dien-mat-troi-mai-nha-198261216211745332.htm"
+    }
+   ]
+  },
+  {
+   "id": "langson-du-thao-ho-tro",
+   "province": "Lạng Sơn",
+   "date": "2026-12-13",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Lạng Sơn yêu cầu rà soát dự thảo hỗ trợ điện mặt trời mái nhà trước khi trình HĐND",
+   "summary": "Chủ tịch UBND tỉnh yêu cầu Sở Công Thương rà soát căn cứ pháp lý và khả năng ngân sách. Theo SOLIQ, dự thảo nêu mức tối đa 4 triệu đồng mỗi hộ, gồm điện mặt trời và pin lưu trữ.",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "name": "Tiền Phong (13/12/2026)",
+     "url": "https://tienphong.vn/nghien-cuu-ho-tro-nguoi-dan-lap-dat-dien-mat-troi-mai-nha-post1902639.tpo"
+    },
+    {
+     "name": "SOLIQ (cập nhật 25/12/2026)",
+     "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+    }
+   ],
+   "caveat": "HĐND tỉnh chưa thông qua. Mức 4 triệu đồng chỉ thấy ở nguồn tổng hợp của doanh nghiệp."
+  },
+  {
+   "id": "ninhbinh-bess-13-tram",
+   "province": "Ninh Bình",
+   "date": "2026-12-12",
+   "topic": "du-an",
+   "tech": "bess",
+   "title": "Ninh Bình dự kiến có BESS tại 13 trạm 110 kV, tổng 85 MW/170 MWh",
+   "summary": "Giai đoạn đầu triển khai 60 MW/120 MWh tại 9 trạm. Giai đoạn tiếp theo 25 MW/50 MWh dự tính đóng điện đầu quý I/2027.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Nhân Dân (12/12/2026)",
+     "url": "https://nhandan.vn/mien-bac-tang-toc-hoan-thien-cac-he-thong-pin-luu-tru-chuan-bi-cho-mua-kho-nam-2027-post1009531.html"
+    },
+    {
+     "name": "Báo Xây Dựng (11/12/2026)",
+     "url": "https://baoxaydung.vn/mien-bac-lap-pin-luu-tru-de-giam-ap-luc-dien-gio-cao-diem-192261210170624054.htm"
+    }
+   ]
+  },
+  {
+   "id": "hue-nq-ho-tro-3-trieu",
+   "province": "Huế",
+   "date": "2026-12-12",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Huế hỗ trợ hộ lắp điện mặt trời và lưu trữ tối đa 3 triệu đồng",
+   "summary": "Tấm pin được hỗ trợ 500.000 đồng/kWp, tối đa 1,5 triệu đồng. Lưu trữ được thêm 500.000 đồng/kWh, tối đa 1,5 triệu đồng. Kinh phí dự kiến khoảng 52 tỷ đồng cho 2027-2030.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Công Thương - phỏng vấn Giám đốc Sở Công Thương Huế (12/12/2026)",
+     "url": "https://congthuong.vn/thanh-pho-hue-ho-tro-ho-gia-dinh-lap-dat-dien-mat-troi-mai-nha-484896.html"
+    }
+   ]
+  },
+  {
+   "id": "tuyenquang-nq67-ho-tro",
+   "province": "Tuyên Quang",
+   "date": "2026-12-11",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Tuyên Quang hỗ trợ tới 18 triệu đồng, bắt buộc lắp kèm lưu trữ",
+   "summary": "Nghị quyết 67/2026 áp dụng 2027-2030, yêu cầu từ 1 kWp và pin từ 2 kWh. Hộ thường được tối đa 4,5 triệu đồng; hộ nghèo, cận nghèo chưa có điện lưới được 9 hoặc 18 triệu đồng tùy địa bàn.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Báo Tuyên Quang (11/12/2026)",
+     "url": "https://baotuyenquang.com.vn/chinh-sach-voi-cuoc-song/202612/tuyen-quang-ho-tro-kinh-phi-lap-dat-dien-mat-troi-mai-nha-giai-doan-20272030-72a06ab/"
+    },
+    {
+     "name": "Thanh Niên (12/12/2026)",
+     "url": "https://thanhnien.vn/tuyen-quang-ho-tro-toi-18-trieu-dong-lap-dien-mat-troi-chi-tien-sau-15-ngay-185261212161909826.htm"
+    }
+   ]
+  },
+  {
+   "id": "daklak-nq-41-ho-chua-co-dien",
+   "province": "Đắk Lắk",
+   "date": "2026-12-11",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Đắk Lắk hỗ trợ đến 60 triệu đồng cho hộ chưa có điện lưới lắp điện mặt trời có lưu trữ",
+   "summary": "Nghị quyết 41/2026/NQ-HĐND áp dụng 2027-2028 cho hệ 2,5 kWp kèm lưu trữ. Hộ dân tộc thiểu số, hộ nghèo và cận nghèo được tối đa 60 triệu đồng. Hộ khác được tối đa 30 triệu đồng.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Sở Công Thương Đắk Lắk (19/12/2026)",
+     "url": "https://socongthuong.daklak.gov.vn/vi/news/nang-luong/dak-lak-ban-hanh-chinh-sach-ho-tro-ho-gia-dinh-chua-su-dung-dien-luoi-quoc-gia-lap-dat-he-thong-dien-mat-troi-mai-nha-co-luu-tru-dien-6684.html"
+    }
+   ]
+  },
+  {
+   "id": "phutho-nq39-ho-tro",
+   "province": "Phú Thọ",
+   "date": "2026-12-10",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Phú Thọ hỗ trợ hộ lắp điện mặt trời kèm lưu trữ từ 7 đến 10,5 triệu đồng",
+   "summary": "Nghị quyết 39/2026 áp dụng từ 2027 đến hết 2030. Theo SOLIQ, mức thường tối đa 7 triệu đồng; hộ ưu tiên và địa bàn khó khăn được nhân 1,5 lần.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Báo Phú Thọ (26/12/2026)",
+     "url": "https://baophutho.vn/dien-mat-troi-bai-toan-xanh-hoa-tu-cong-so-toi-nha-may-266986.htm"
+    },
+    {
+     "name": "SOLIQ (cập nhật 25/12/2026)",
+     "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+    }
+   ]
+  },
+  {
+   "id": "nghean-nq-ho-tro-4-trieu",
+   "province": "Nghệ An",
+   "date": "2026-12-10",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Nghệ An hỗ trợ hộ lắp điện mặt trời và lưu trữ tối đa 4 triệu đồng",
+   "summary": "HĐND tỉnh thông qua nghị quyết cho giai đoạn 2027-2030. Phần điện mặt trời được 1 triệu đồng/kWp, tối đa 2 triệu đồng. Lưu trữ được thêm 1 triệu đồng/kWh, tối đa 2 triệu đồng.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Vietnam.vn (10/12/2026)",
+     "url": "https://www.vietnam.vn/nghe-an-ho-tro-toi-da-4-trieu-dong-cho-ho-gia-dinh-lap-dat-dien-mat-troi-mai-nha-va-he-thong-luu-tru-dien"
+    },
+    {
+     "name": "Thương hiệu và Công luận (27/12/2026)",
+     "url": "https://thuonghieucongluan.com.vn/nghe-an-ho-tro-nguoi-dan-lap-dien-mat-troi-mai-nha-muc-toi-da-4-trieu-dong-a346544.html"
+    }
+   ]
+  },
+  {
+   "id": "danang-nq-ho-tro-6-trieu",
+   "province": "Đà Nẵng",
+   "date": "2026-12-10",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Đà Nẵng chi 240 tỷ đồng hỗ trợ điện mặt trời mái nhà hộ gia đình",
+   "summary": "HĐND thành phố thông qua hỗ trợ 1 triệu đồng/kWp, tối đa 3 triệu đồng/hộ. Có lưu trữ từ 3 kWh được thêm 3 triệu đồng, tổng tối đa 6 triệu đồng. Chính sách áp dụng giai đoạn 2027-2030.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "VnEconomy (11/12/2026)",
+     "url": "https://vneconomy.vn/da-nang-thong-qua-nghi-quyet-ve-chinh-sach-ho-tro-lap-dien-mat-troi-mai-nha.htm"
+    },
+    {
+     "name": "Vietnam.vn (10/12/2026)",
+     "url": "https://www.vietnam.vn/da-nang-danh-240-ty-dong-ho-tro-phat-trien-dien-mat-troi-mai-nha"
+    }
+   ]
+  },
+  {
+   "id": "quangngai-nq-ho-tro-4-trieu",
+   "province": "Quảng Ngãi",
+   "date": "2026-12-10",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Quảng Ngãi hỗ trợ hộ lắp điện mặt trời và lưu trữ đến 4 triệu đồng",
+   "summary": "HĐND tỉnh thông qua hỗ trợ 2 triệu đồng cho hệ thống từ 4 kWp. Có lưu trữ từ 5 kWh được thêm 2 triệu đồng. Áp dụng giai đoạn 2027-2030.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ (10/12/2026)",
+     "url": "https://tuoitre.vn/ho-dan-o-quang-ngai-lap-dien-mat-troi-tu-nam-2027-duoc-ho-tro-den-4-trieu-dong-100261210110336029.htm"
+    }
+   ]
+  },
+  {
+   "id": "gialai-nq-107-nong-nghiep",
+   "province": "Gia Lai",
+   "date": "2026-12-10",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Gia Lai hỗ trợ điện mặt trời có lưu trữ cho sản xuất nông nghiệp chưa có điện lưới",
+   "summary": "Nghị quyết 107/2026/NQ-HĐND hỗ trợ 2,5 triệu đồng/kW inverter, kèm lưu trữ tối thiểu 1 kWh. Mức tối đa 10 triệu đồng/hệ thống. Tổng kinh phí dự kiến khoảng 40 tỷ đồng.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Báo Gia Lai (21/12/2026)",
+     "url": "https://baogialai.com.vn/gia-lai-va-cac-dia-phuong-trien-khai-chinh-sach-ho-tro-dien-mat-troi-ra-sao-post609386.html"
+    }
+   ],
+   "caveat": "Chỉ áp dụng cho tổ chức, cá nhân trực tiếp sản xuất nông nghiệp ở khu vực chưa có điện lưới quốc gia."
+  },
+  {
+   "id": "haiphong-nq61-ho-tro",
+   "province": "Hải Phòng",
+   "date": "2026-12-09",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Hải Phòng hỗ trợ 2-4 triệu đồng mỗi hộ lắp điện mặt trời mái nhà trong năm 2027",
+   "summary": "HĐND thành phố thông qua nghị quyết ngày 9/12. Hộ chỉ lắp điện mặt trời được 2 triệu đồng, hộ lắp kèm lưu trữ được 4 triệu đồng. Ngân sách dự kiến 18 tỷ đồng.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Báo Hải Phòng (09/12/2026)",
+     "url": "https://baohaiphong.vn/ho-tro-2-4-trieu-dong-ho-lap-dat-dien-mat-troi-trong-nam-2027-560508.html"
+    },
+    {
+     "name": "Tuổi Trẻ (09/12/2026)",
+     "url": "https://tuoitre.vn/nguoi-dan-lap-dien-mat-troi-duoc-hai-phong-quang-ninh-ho-tro-bao-nhieu-tien-100261209101929216.htm"
+    },
+    {
+     "name": "SOLIQ (cập nhật 25/12/2026)",
+     "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+    }
+   ]
+  },
+  {
+   "id": "caobang-nq51-ho-tro",
+   "province": "Cao Bằng",
+   "date": "2026-12-09",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Cao Bằng hỗ trợ tối đa 3 triệu đồng mỗi hộ lắp điện mặt trời mái nhà",
+   "summary": "Nghị quyết 51/2026 hỗ trợ 500.000 đồng/kWp và 500.000 đồng/kWh pin, mỗi phần tối đa 1,5 triệu đồng. Chính sách áp dụng từ 2027 đến hết 2030.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "SOLIQ (cập nhật 25/12/2026)",
+     "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+    }
+   ],
+   "caveat": "Nguồn là trang của doanh nghiệp lắp đặt; chưa mở được văn bản gốc."
+  },
+  {
+   "id": "hatinh-nq-35-ho-tro",
+   "province": "Hà Tĩnh",
+   "date": "2026-12-09",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Hà Tĩnh hỗ trợ tối đa 4 triệu đồng/hộ lắp điện mặt trời có lưu trữ",
+   "summary": "Nghị quyết 35/2026/NQ-HĐND hỗ trợ 500.000 đồng/kW inverter, tối đa 2 triệu đồng. Lưu trữ từ 2 kWh được thêm 500.000 đồng/kWh, tối đa 2 triệu đồng. Áp dụng cho hệ thống hoàn thành từ 2027 đến hết 2030.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Môi trường và Cuộc sống (23/12/2026)",
+     "url": "https://moitruong.net.vn/ha-tinh-ho-tro-toi-da-4-trieu-dong-ho-lap-dien-mat-troi-mai-nha-105690.html"
+    },
+    {
+     "name": "Thương hiệu và Công luận (23/12/2026)",
+     "url": "https://thuonghieucongluan.com.vn/ha-tinh-ban-hanh-nghi-quyet-quy-dinh-chinh-sach-ho-tro-ho-dan-lap-dat-dien-mat-troi-a346190.html"
+    }
+   ],
+   "caveat": "Hai báo đăng nội dung gần giống nhau; chưa mở được văn bản gốc."
+  },
+  {
+   "id": "hcm-nq-ho-tro-dmtmn",
+   "province": "TP.HCM",
+   "date": "2026-12-09",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "TP.HCM hỗ trợ hộ lắp điện mặt trời mái nhà, cao nhất 35 triệu đồng",
+   "summary": "HĐND TP.HCM thông qua nghị quyết hỗ trợ giai đoạn 2027-2030, hiệu lực từ 1/1/2027. Hộ nghèo được trả chi phí thực tế, tối đa 35 triệu đồng. Nhóm tính theo công suất được 2 triệu đồng/kWp (tối đa 6 triệu) và thêm 2 triệu đồng/kWh pin lắp đồng bộ (tối đa 6 triệu).",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Thanh Niên (09/12/2026)",
+     "url": "https://thanhnien.vn/tphcm-ho-tro-den-35-trieu-dong-ho-lap-dien-mat-troi-mai-nha-185261209154800071.htm"
+    },
+    {
+     "name": "Tuổi Trẻ (29/12/2026)",
+     "url": "https://tuoitre.vn/lap-dat-dien-mat-troi-mai-nha-tai-tphcm-duoc-ho-tro-toi-12-trieu-dong-nguoi-dan-quyet-xuong-tien-100261229115253839.htm"
+    }
+   ],
+   "caveat": "Không phải hộ nào cũng được cấp tiền: chỉ một số nhóm đối tượng. Các hộ khác được hỗ trợ kỹ thuật và tự đầu tư."
+  },
+  {
+   "id": "tayninh-nq-85-ho-tro-dmtmn",
+   "province": "Tây Ninh",
+   "date": "2026-12-09",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Tây Ninh hỗ trợ tối đa 6 triệu đồng/hộ lắp điện mặt trời mái nhà và pin",
+   "summary": "Theo Nghị quyết 85/2026/NQ-HĐND, mỗi kWp được hỗ trợ 1 triệu đồng, tối đa 3 triệu. Lắp thêm pin lưu trữ được thêm tối đa 3 triệu đồng. Chính sách áp dụng từ 1/1/2027 đến hết năm 2030.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Bảo vệ Pháp luật (14/12/2026)",
+     "url": "https://baovephapluat.vn/chuyen-doi-xanh-tiet-kiem-nang-luong/tay-ninh-ho-tro-toi-da-6-trieu-dong-ho-lap-dien-mat-troi-mai-nha-212069.html"
+    },
+    {
+     "name": "SOLIQ (cập nhật 12/2026)",
+     "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
+    }
+   ]
+  },
+  {
+   "id": "dongthap-de-xuat-500mw-bo-bao",
+   "province": "Đồng Tháp",
+   "date": "2026-12-09",
+   "topic": "du-an",
+   "tech": "pv",
+   "title": "Đồng Tháp đề xuất bổ sung 500 MW điện mặt trời trên bờ bao vùng nuôi thủy sản",
+   "summary": "UBND tỉnh gửi Bộ Công Thương đề xuất đưa 500 MW điện mặt trời tập trung vào Quy hoạch điện VIII điều chỉnh. Các dự án dự kiến tận dụng bờ bao, bờ đê; tỉnh có khoảng 4.230 ha nuôi trồng thủy sản.",
+   "status": "unconfirmed",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ (09/12/2026)",
+     "url": "https://tuoitre.vn/dong-thap-de-xuat-bo-sung-500mw-dien-mat-troi-tren-bo-bao-vung-nuoi-thuy-san-100261209073101453.htm"
+    }
+   ],
+   "caveat": "Mới là đề xuất, chưa được bổ sung vào quy hoạch."
+  },
+  {
+   "id": "quangninh-nq-ho-tro-6-trieu",
+   "province": "Quảng Ninh",
+   "date": "2026-12-08",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Quảng Ninh thông qua mức hỗ trợ tối đa 6 triệu đồng mỗi hộ",
+   "summary": "Hỗ trợ 1 triệu đồng/kWp và 1 triệu đồng/kWh pin, mỗi phần tối đa 3 triệu đồng. Chính sách dành cho hệ lắp mới tại nhà ở riêng lẻ đã có giấy chứng nhận đất. Khảo sát đến 27/11 cho thấy khoảng 40% số hộ trả lời có nhu cầu và khả năng lắp.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Báo Quảng Ninh (09/12/2026)",
+     "url": "https://baoquangninh.vn/som-dua-nghi-quyet-ho-tro-dien-mat-troi-mai-nha-den-voi-nguoi-dan-post3429671.html"
+    },
+    {
+     "name": "Tuổi Trẻ (09/12/2026)",
+     "url": "https://tuoitre.vn/nguoi-dan-lap-dien-mat-troi-duoc-hai-phong-quang-ninh-ho-tro-bao-nhieu-tien-100261209101929216.htm"
+    }
+   ]
+  },
+  {
+   "id": "ninhbinh-ho-dan-lap-bess",
+   "province": "Ninh Bình",
+   "date": "2026-12-08",
+   "topic": "thi-truong",
+   "tech": "both",
+   "title": "Ninh Bình: 843 hộ đã lắp pin lưu trữ cùng điện mặt trời",
+   "summary": "Theo Điện lực Ninh Bình, tính đến 31/8/2026 có 1.865 hộ lắp điện mặt trời mái nhà, gần 17,9 MWp. Trong đó 843 hộ có lưu trữ, tổng dung lượng 20.315 kWh.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Diễn đàn Doanh nghiệp (08/12/2026)",
+     "url": "https://diendandoanhnghiep.vn/ninh-binh-khoi-thong-hanh-lang-phap-ly-but-pha-dien-mat-troi-mai-nha-10188621.html"
+    }
+   ]
+  },
+  {
+   "id": "vinhlong-dmt-tra-vinh-gd2-bess",
+   "province": "Vĩnh Long",
+   "date": "2026-12-07",
+   "topic": "du-an",
+   "tech": "both",
+   "title": "Vĩnh Long chấp thuận nhà máy điện mặt trời Trà Vinh giai đoạn 2 kèm BESS",
+   "summary": "Dự án 50 MW tại phường Duyên Hải có pin lưu trữ 5 MW/10 MWh, vốn 808,23 tỷ đồng. Nhà đầu tư là Công ty cổ phần Điện mặt trời Trung Nam Trà Vinh. Dự kiến khởi công quý I/2027 và vận hành thương mại quý IV/2027.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Báo Đầu tư (08/12/2026)",
+     "url": "https://baodautu.vn/trungnam-group-dau-tu-hon-4123-ty-dong-vao-hai-du-an-nang-luong-tai-tao-tai-vinh-long-d756453.html"
+    }
+   ]
+  },
+  {
+   "id": "angiang-dau-noi-dmt-an-giang-an-cu",
+   "province": "An Giang",
+   "date": "2026-12-07",
+   "topic": "du-an",
+   "tech": "pv",
+   "title": "Bộ Công Thương duyệt lại phương án đấu nối hai nhà máy điện mặt trời tại An Giang",
+   "summary": "Quyết định 3254/QĐ-BCT điều chỉnh đấu nối dự án điện mặt trời An Giang và An Cư. Nhà máy An Giang đấu nối 110 kV về trạm của Nhà máy Sao Mai. Nhà máy An Cư đấu nối 220 kV trên đường dây Châu Đốc - Kiên Bình.",
+   "status": "confirmed",
+   "sources": [
+    {
+     "name": "Tạp chí Công Thương (16/12/2026)",
+     "url": "https://tapchicongthuong.vn/phe-duyet-dieu-chinh-cap-nhat-phuong-an-dau-noi-du-an-nha-may-dien-mat-troi-an-giang-va-an-cu-574632.htm"
+    }
+   ]
+  },
+  {
+   "id": "khanhhoa-hoa-son-suoi-ong-4",
+   "province": "Khánh Hòa",
+   "date": "2026-12-05",
+   "topic": "du-an",
+   "tech": "both",
+   "title": "Hai nhà đầu tư qua vòng sơ bộ dự án điện mặt trời Hòa Sơn Suối ông 4 350 MW",
+   "summary": "Trung Nam Ninh Sơn 4 và VinEnergo cùng đạt đánh giá năng lực sơ bộ, bước sang đấu thầu. Tổng vốn khoảng 5.592 tỷ đồng, có pin lưu trữ tối thiểu 10% công suất trong 2 giờ. Kế hoạch phát điện quý 4/2028.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Vietstock (18/12/2026)",
+     "url": "https://vietstock.vn/2026/12/hai-ong-lon-cung-dat-so-bo-nang-luc-tai-dien-mat-troi-hoa-son-suoi-ong-4-o-khanh-hoa-768-1525096.htm"
+    }
+   ]
+  },
+  {
+   "id": "phutho-29-toa-nha-cong-so",
+   "province": "Phú Thọ",
+   "date": "2026-12-04",
+   "topic": "du-an",
+   "tech": "pv",
+   "title": "Phú Thọ duyệt chủ trương lắp điện mặt trời tại 29 tòa nhà công sở cấp tỉnh",
+   "summary": "Quyết định 4141/QĐ-UBND duyệt tổng công suất khoảng 3.630 kWp, vốn sơ bộ 77,383 tỷ đồng từ ngân sách tỉnh. Sở Công Thương làm chủ đầu tư.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Vietnam.vn/Nhà báo và Công luận (04/12/2026)",
+     "url": "https://www.vietnam.vn/phu-tho-dau-tu-hon-77-ty-dong-lap-dat-dien-mat-troi-mai-nha-cho-29-toa-nha-cong-so-cap-tinh"
+    }
+   ]
+  },
+  {
+   "id": "hanoi-evnhanoi-micro-kit-ban-cong",
+   "province": "Hà Nội",
+   "date": "2026-12-03",
+   "topic": "san-pham",
+   "tech": "pv",
+   "title": "EVNHANOI lắp thử điện mặt trời ban công cho một số hộ chung cư",
+   "summary": "EVNHANOI hỗ trợ toàn bộ chi phí lắp bộ Micro Kit cho một số căn hộ tại phường Lĩnh Nam. Đơn vị dự kiến lắp xong trước ngày 15/12.",
+   "status": "single",
+   "sources": [
+    {
+     "name": "Tiền Phong (03/12/2026)",
+     "url": "https://tienphong.vn/evnhanoi-ho-tro-lap-dien-mat-troi-ban-cong-cho-ho-dan-post1899702.tpo"
+    }
+   ],
+   "caveat": "Chưa thấy tin xác nhận đã lắp xong."
+  }
+ ]
+}

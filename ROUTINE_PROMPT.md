@@ -17,6 +17,7 @@ Cơ chế, chính sách, thị trường và giá, dự án, sản phẩm mới 
 - Nếu file của hôm nay đã có: giữ nguyên tin cũ, chỉ thêm tin mới, cập nhật `checkedAt`.
 - Chỉ tạo hoặc sửa đúng một file `data/YYYY-MM-DD.json`, cấu trúc như file đã có trong `data/`. `data/index.json` do `node build.mjs` tự ghi: không sửa tay, nhưng phải commit cùng.
 - `topic`: chinh-sach | thi-truong | du-an | san-pham. `tech`: pv | bess | both. `date` của tin là ngày sự kiện hoặc ngày đăng nguồn.
+- `province` (khi tin thuộc một tỉnh, thành cụ thể): đúng tên trong `REGIONS` ở `render.js` (34 tỉnh, thành). Trang Tỉnh thành tự lấy tin theo trường này. Mỗi lần chạy cũng tìm tin mới của các địa phương. Không sửa `data/tinh-thanh.json` (kho tin bổ sung ban đầu), nhưng đọc nó để tránh đăng trùng.
 - `visual` (không bắt buộc): `bars` hoặc `stat`, chỉ dùng số có trong nguồn.
 - Chạy `node build.mjs`. Lỗi thì sửa dữ liệu rồi chạy lại. Không sửa `build.mjs`, giao diện hay file khác.
 

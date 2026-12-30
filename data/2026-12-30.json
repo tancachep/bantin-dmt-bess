@@ -34,7 +34,7 @@
       ]
     },
     {
-      "id": "thainguyen-ho-tro",
+      "id": "thainguyen-ho-tro", "province": "Thái Nguyên",
       "date": "2026-12-29",
       "topic": "chinh-sach",
       "tech": "both",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "id": "thanhhoa-dmtmn",
+      "id": "thanhhoa-dmtmn", "province": "Thanh Hóa",
       "date": "2026-12-29",
       "topic": "thi-truong",
       "tech": "pv",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "id": "daklak-krong-hnang-noi",
+      "id": "daklak-krong-hnang-noi", "province": "Đắk Lắk",
       "date": "2026-12-29",
       "topic": "du-an",
       "tech": "both",

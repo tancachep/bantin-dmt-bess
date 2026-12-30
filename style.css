@@ -101,3 +101,9 @@ a:hover{color:var(--amber)}
 .tr{background:#f3e3a3;border-radius:6px}.tr i{background:#e0a800}.bars.bess .tr i{background:var(--amber)}
 .caveat{border-radius:12px}
 footer.site{background:var(--soft);color:var(--ink);border-top:4px solid var(--yellow)}
+.region h3{font-size:14px;margin:12px 0 6px}
+.provs{display:flex;flex-wrap:wrap;gap:8px}
+.provs a{border:1.5px solid var(--yellow);border-radius:999px;padding:6px 12px;color:var(--ink);font-size:13px}
+.provs a.zero{border-color:#ddd;color:var(--muted)}
+.provs a[aria-current]{background:var(--yellow);color:var(--ink)}
+.meta a{color:var(--amber);font-weight:700}

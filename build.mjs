@@ -18,7 +18,13 @@ writeFileSync('data/index.json', JSON.stringify(files.slice(0, MAX_DAYS)) + '\n'
 
 mkdirSync('dist', { recursive: true });
 const recent = days.slice(0, MAX_DAYS);
-const parts = { NAV: renderNav(), DATE: renderDateline(recent), MAIN: renderMain(recent), SIDE: renderSide(recent), DATA: JSON.stringify(recent).replaceAll('<', '\\u003c') };
+let local = [];
+try {
+  const store = JSON.parse(readFileSync('data/tinh-thanh.json', 'utf8'));
+  check(store, 'tinh-thanh.json');
+  local = store.posts;
+} catch (e) { fail(`tinh-thanh.json: ${e.message}`); }
+const parts = { NAV: renderNav(), DATE: renderDateline(recent), MAIN: renderMain(recent, '', local), SIDE: renderSide(recent), DATA: JSON.stringify({ days: recent, local }).replaceAll('<', '\\u003c') };
 writeFileSync('dist/index.html', readFileSync('template.html', 'utf8').replace(/<!--(NAV|DATE|MAIN|SIDE|DATA)-->/g, (_, k) => parts[k]));
 for (const f of ['style.css', 'app.js', 'render.js', 'art.js']) copyFileSync(f, `dist/${f}`);
 for (const f of readdirSync('icons')) copyFileSync(`icons/${f}`, `dist/${f}`);

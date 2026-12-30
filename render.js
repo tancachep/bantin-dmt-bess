@@ -5,6 +5,12 @@ const STATUS = { confirmed: ['đã xác nhận', 'ok'], single: ['một nguồn'
 export const MAX_DAYS = 30;
 import { art } from './art.js';
 
+export const REGIONS = {
+  'Miền Bắc': ['Hà Nội', 'Hải Phòng', 'Quảng Ninh', 'Bắc Ninh', 'Hưng Yên', 'Ninh Bình', 'Phú Thọ', 'Thái Nguyên', 'Lạng Sơn', 'Cao Bằng', 'Tuyên Quang', 'Lào Cai', 'Lai Châu', 'Điện Biên', 'Sơn La'],
+  'Miền Trung và Tây Nguyên': ['Thanh Hóa', 'Nghệ An', 'Hà Tĩnh', 'Quảng Trị', 'Huế', 'Đà Nẵng', 'Quảng Ngãi', 'Gia Lai', 'Đắk Lắk', 'Khánh Hòa', 'Lâm Đồng'],
+  'Miền Nam': ['TP.HCM', 'Đồng Nai', 'Tây Ninh', 'Vĩnh Long', 'Đồng Tháp', 'Cần Thơ', 'Cà Mau', 'An Giang'],
+};
+const PROVINCES = Object.values(REGIONS).flat();
 const fail = (msg) => { throw new Error(msg); };
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const vnDate = (d) => d.split('-').reverse().join('/');
@@ -12,7 +18,9 @@ const isDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(
 const num = (v) => String(v).replace('.', ',');
 
 export function check(day, file) {
-  if (!isDate(day.date) || file !== `${day.date}.json`) fail(`${file}: trường date phải trùng tên file`);
+  // tinh-thanh.json: kho tin theo địa phương, không gắn với một ngày.
+  const local = file === 'tinh-thanh.json';
+  if (!isDate(day.date) || (!local && file !== `${day.date}.json`)) fail(`${file}: trường date phải trùng tên file`);
   if (!Array.isArray(day.posts)) fail(`${file}: thiếu posts`);
   if (!day.posts.length && !day.note) fail(`${file}: ngày không có tin phải ghi note`);
   const ids = new Set();
@@ -21,6 +29,7 @@ export function check(day, file) {
     if (!/^[a-z0-9-]+$/.test(p.id || '') || ids.has(p.id)) fail(`${at}: id sai hoặc trùng`);
     ids.add(p.id);
     if (!isDate(p.date) || p.date > day.date) fail(`${at}: ngày sai`);
+    if (p.province ? !PROVINCES.includes(p.province) : local) fail(`${at}: tỉnh thành sai`);
     if (!TOPICS[p.topic]) fail(`${at}: topic sai`);
     if (!TECH[p.tech]) fail(`${at}: tech sai`);
     if (!STATUS[p.status]) fail(`${at}: status sai`);
@@ -45,8 +54,11 @@ function visual(v, tech) {
 }
 
 const link = (p) => `#/bai/${p.day}/${p.id}`;
+const fold = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
+const slug = (s) => fold(s).replace(/[^a-z0-9]+/g, '-');
+const provinceLink = (name) => `#/tinh/${slug(name)}`;
 const badge = (p) => `<span class="st ${STATUS[p.status][1]}">${STATUS[p.status][0]}</span>`;
-const meta = (p) => `<div class="meta"><time datetime="${p.date}">${vnDate(p.date)}</time> · ${TECH[p.tech]} ${badge(p)}</div>`;
+const meta = (p) => `<div class="meta"><time datetime="${p.date}">${vnDate(p.date)}</time> · ${TECH[p.tech]}${p.province ? ` · <a href="${provinceLink(p.province)}">${p.province}</a>` : ''} ${badge(p)}</div>`;
 const title = (p, tag = 'h3') => `<${tag}><a href="${link(p)}">${esc(p.title)}</a></${tag}>`;
 const thumb = (p) => `<a class="thumb" href="${link(p)}" tabindex="-1" aria-hidden="true">${art(p)}</a>`;
 const head = (text, href) => `<h2 class="sec">${href ? `<a href="${href}">${esc(text)} »</a>` : esc(text)}</h2>`;
@@ -81,12 +93,27 @@ ${visual(p.visual, p.tech)}${p.caveat ? `<p class="caveat"><b>Lưu ý:</b> ${esc
 ${related.length ? `<section class="block">${head('Tin cùng chuyên mục')}${related.map(item).join('')}</section>` : ''}`;
 }
 
-const fold = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
 
-export function renderMain(days, hash = '') {
+const newest = (a, b) => b.date.localeCompare(a.date);
+
+// Trang tỉnh thành: gồm kho tin địa phương và tin hằng ngày có ghi tỉnh.
+function provinces(all, key) {
+  const tagged = all.filter((p) => p.province).sort(newest);
+  const count = (name) => tagged.filter((p) => p.province === name).length;
+  const picker = Object.entries(REGIONS).map(([region, names]) => `<section class="region"><h3>${region}</h3><div class="provs">${names.map((n) => `<a href="${provinceLink(n)}"${slug(n) === key ? ' aria-current="page"' : ''}${count(n) ? '' : ' class="zero"'}>${n}${count(n) ? ` <b>${count(n)}</b>` : ''}</a>`).join('')}</div></section>`).join('');
+  const name = PROVINCES.find((n) => slug(n) === key);
+  const body = name
+    ? `${head(name, '#/tinh')}${tagged.filter((p) => p.province === name).map(item).join('') || '<p class="note">Chưa tìm thấy tin từ 01/12/2026.</p>'}`
+    : Object.entries(REGIONS).map(([region, names]) => `${head(region)}${tagged.filter((p) => names.includes(p.province)).map(item).join('') || '<p class="note">Chưa có tin.</p>'}`).join('');
+  return `${name ? body : ''}${head('Chọn tỉnh, thành')}<p class="note">Tin và chính sách từ 01/12/2026. Số bên cạnh là số tin.</p>${picker}${name ? '' : body}`;
+}
+
+export function renderMain(days, hash = '', local = []) {
   const posts = flatten(days);
+  const all = [...posts, ...local.map((p) => ({ ...p, day: 'tinh' }))];
   const [, kind, a, b] = hash.split('/');
-  if (kind === 'bai') return article(posts, a, b);
+  if (kind === 'bai') return article(all, a, b);
+  if (kind === 'tinh') return provinces(all, a);
   if (kind === 'muc' && TOPICS[a]) {
     const list = posts.filter((p) => p.topic === a);
     return `${head(TOPICS[a])}${list.map(item).join('') || '<p class="note">Chưa có tin thuộc chuyên mục này.</p>'}`;
@@ -94,10 +121,11 @@ export function renderMain(days, hash = '') {
   if (kind === 'tim') {
     let q = '';
     try { q = decodeURIComponent(a || ''); } catch { /* địa chỉ gõ tay sai mã */ }
-    const list = posts.filter((p) => fold(`${p.title} ${p.summary}`).includes(fold(q)));
+    const list = all.filter((p) => fold(`${p.title} ${p.summary} ${p.province || ''}`).includes(fold(q)));
     return `${head(`Kết quả tìm: ${q}`)}${list.map(item).join('') || '<p class="note">Không có tin phù hợp.</p>'}`;
   }
-  return home(posts);
+  const near = all.filter((p) => p.province).sort(newest).slice(0, 5);
+  return `${home(posts)}${near.length ? `<section class="block">${head('Tỉnh thành', '#/tinh')}${near.map(item).join('')}</section>` : ''}`;
 }
 
 export function renderSide(days) {
@@ -115,4 +143,4 @@ export function renderDateline(days) {
   return `${thu} ${vnDate(d.date)}${d.checkedAt ? ` · cập nhật ${esc(d.checkedAt)}` : ''}${d.note ? ` · ${esc(d.note)}` : ''}`;
 }
 
-export const renderNav = () => [['', 'Trang chủ'], ...Object.entries(TOPICS)].map(([k, l]) => `<a href="#/${k ? `muc/${k}` : ''}">${l}</a>`).join('');
+export const renderNav = () => [['', 'Trang chủ'], ...Object.entries(TOPICS)].map(([k, l]) => `<a href="#/${k ? `muc/${k}` : ''}">${l}</a>`).join('') + '<a href="#/tinh">Tỉnh thành</a>';

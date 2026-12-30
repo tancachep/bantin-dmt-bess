@@ -269,7 +269,7 @@
       ]
     },
     {
-      "id": "gialai-3-du-an",
+      "id": "gialai-3-du-an", "province": "Gia Lai",
       "date": "2026-12-18",
       "topic": "du-an",
       "tech": "pv",
@@ -303,7 +303,7 @@
       ]
     },
     {
-      "id": "sonla-noi",
+      "id": "sonla-noi", "province": "Sơn La",
       "date": "2026-12-17",
       "topic": "du-an",
       "tech": "both",
@@ -325,7 +325,7 @@
       ]
     },
     {
-      "id": "bess-evnhanoi",
+      "id": "bess-evnhanoi", "province": "Hà Nội",
       "date": "2026-12-12",
       "topic": "du-an",
       "tech": "bess",

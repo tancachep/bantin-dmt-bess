@@ -3,14 +3,14 @@ import { check, renderMain, renderSide, renderDateline, MAX_DAYS } from './rende
 // Tin hằng ngày đọc thẳng từ GitHub nên không cần deploy lại. Lỗi mạng thì giữ dữ liệu dựng sẵn.
 const DATA = 'https://raw.githubusercontent.com/tancachep/bantin-dmt-bess/main/data/';
 const $ = (s) => document.querySelector(s);
-let days = JSON.parse($('#du-lieu').textContent);
+let { days, local } = JSON.parse($('#du-lieu').textContent);
 
 function show() {
   const hash = location.hash;
-  $('#main').innerHTML = renderMain(days, hash);
+  $('#main').innerHTML = renderMain(days, hash, local);
   $('#side').innerHTML = renderSide(days);
   $('.dateline').innerHTML = renderDateline(days);
-  const here = hash.startsWith('#/muc/') ? hash : hash.length > 2 ? '' : '#/';
+  const here = hash.startsWith('#/tinh') ? '#/tinh' : hash.startsWith('#/muc/') ? hash : hash.length > 2 ? '' : '#/';
   document.querySelectorAll('.menu a').forEach((a) => {
     if (a.getAttribute('href') === here) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -42,6 +42,11 @@ async function refresh() {
   // Ngày mới nhất hỏng thì giữ nguyên bản dựng sẵn.
   if (!fresh[0]) return;
   days = fresh.filter(Boolean);
+  try {
+    const store = await getJson('tinh-thanh.json');
+    check(store, 'tinh-thanh.json');
+    local = store.posts;
+  } catch (e) { console.warn(e.message); }
   show();
 }
 refresh().catch((e) => console.warn(e.message));
