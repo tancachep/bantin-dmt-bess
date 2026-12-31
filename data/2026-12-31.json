@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "note": "",
+  "checkedAt": "07:08",
+  "posts": [
+    {
+      "id": "cn-kiem-soat-cong-suat-2027",
+      "date": "2026-12-26",
+      "topic": "chinh-sach",
+      "tech": "both",
+      "title": "Trung Quốc đưa kiểm soát công suất pin mặt trời, pin lithium vào nhiệm vụ 2027",
+      "summary": "Bộ Công nghiệp và Công nghệ thông tin Trung Quốc cho biết năm 2027 sẽ quản lý công suất sản xuất quang điện, pin lithium và xử lý cạnh tranh giá thiếu trật tự. Thông báo đưa ra sau hội nghị ngày 25–26/12.",
+      "caveat": "Chưa có chỉ tiêu, hạn ngạch hay lộ trình, nên chưa thể tính tác động lên giá hàng nhập về Việt Nam.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "name": "The Next Web (26/12/2026)",
+          "url": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027"
+        },
+        {
+          "name": "ESG News (29/12/2026)",
+          "url": "https://esgnews.com/china-miit-solar-battery-capacity-2027/"
+        }
+      ]
+    },
+    {
+      "id": "gia-cell-topcon-3012",
+      "date": "2026-12-30",
+      "topic": "thi-truong",
+      "tech": "pv",
+      "title": "Giá cell TOPCon giảm 1,9%, module tại Trung Quốc vẫn 0,711 NDT/W",
+      "summary": "Khảo sát tuần 24–30/12 của InfoLink: cell TOPCon khổ 182 mm trung bình 0,255 NDT/W, giảm 1,9%. Module TOPCon trung bình 0,711 NDT/W, bằng mức tuần trước.",
+      "status": "confirmed",
+      "visual": {
+        "type": "stat",
+        "value": "0,255",
+        "unit": "NDT/W",
+        "caption": "Cell TOPCon 182 mm, giảm 1,9%"
+      },
+      "sources": [
+        {
+          "name": "InfoLink, giá giao ngay PV (30/12/2026)",
+          "url": "https://www.infolink-group.com/spot-price/"
+        }
+      ]
+    },
+    {
+      "id": "gia-cell-lfp-3012",
+      "date": "2026-12-30",
+      "topic": "thi-truong",
+      "tech": "bess",
+      "title": "Cell LFP 314Ah giữ mức 0,340 NDT/Wh, hãng cell cởi mở hơn khi thương lượng giá",
+      "summary": "InfoLink ngày 30/12 ghi nhận cell LFP 314Ah tại Trung Quốc trung bình 0,340 NDT/Wh, đã gồm VAT. Container phía DC làm mát chất lỏng loại 2 giờ trung bình 0,48 NDT/Wh (0,44–0,52). InfoLink nhận xét giá lithium dao động và các hãng cell cởi mở hơn với việc nhượng giá.",
+      "caveat": "Đây là giá tại Trung Quốc, không phải giá hàng về Việt Nam.",
+      "status": "confirmed",
+      "visual": {
+        "type": "bars",
+        "title": "Cell LFP 314Ah ngày 30/12 (NDT/Wh)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Thấp",
+            "value": 0.315
+          },
+          {
+            "label": "Trung bình",
+            "value": 0.34
+          },
+          {
+            "label": "Cao",
+            "value": 0.365
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "InfoLink, giá giao ngay ESS (30/12/2026)",
+          "url": "https://infolink-group.com/spot-price-energy-storage"
+        }
+      ]
+    },
+    {
+      "id": "fronius-ransomware",
+      "date": "2026-12-29",
+      "topic": "san-pham",
+      "tech": "pv",
+      "title": "Hãng inverter Fronius xác nhận bị tấn công mã độc tống tiền",
+      "summary": "Ngày 29/12, Fronius thông báo bị tấn công mã độc tống tiền ở phạm vi hạn chế, kèm ý đồ tống tiền, và đang khắc phục. Hãng cho biết sản phẩm và dịch vụ trung tâm vẫn hoạt động. Theo phân tích hiện tại, dữ liệu khách hàng không bị ảnh hưởng và khách hàng chưa cần làm gì.",
+      "caveat": "Bài nguồn không nêu thời điểm bị tấn công và hệ thống nào bị ảnh hưởng.",
+      "status": "single",
+      "sources": [
+        {
+          "name": "pv magazine (30/12/2026)",
+          "url": "https://www.pv-magazine.com/2026/12/30/fronius-confirms-limited-ransomware-attack-and-extortion-attempt/"
+        }
+      ]
+    }
+  ]
+}
