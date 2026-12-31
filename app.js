@@ -1,4 +1,4 @@
-import { check, renderMain, renderSide, renderDateline, MAX_DAYS } from './render.js';
+import { check, renderMain, renderSide, renderDateline, MAX_DAYS, broken } from './render.js';
 
 // Tin hằng ngày đọc thẳng từ GitHub nên không cần deploy lại. Lỗi mạng thì giữ dữ liệu dựng sẵn.
 const DATA = 'https://raw.githubusercontent.com/tancachep/bantin-dmt-bess/main/data/';
@@ -16,6 +16,14 @@ function show() {
     else a.removeAttribute('aria-current');
   });
 }
+// Ảnh bị chặn hoặc đã gỡ: dựng lại trang chủ để tin khác có ảnh lên làm tin chính.
+let again;
+document.addEventListener('error', (e) => {
+  if (!e.target.matches?.('.pic img')) return;
+  broken.add(e.target.getAttribute('src'));
+  clearTimeout(again);
+  again = setTimeout(() => { if (location.hash.length <= 2) show(); }, 300);
+}, true);
 addEventListener('hashchange', () => { show(); scrollTo(0, 0); });
 $('#search').addEventListener('submit', (e) => {
   e.preventDefault();

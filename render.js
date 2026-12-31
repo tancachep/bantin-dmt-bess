@@ -63,8 +63,13 @@ const badge = (p) => `<span class="st ${STATUS[p.status][1]}">${STATUS[p.status]
 const meta = (p) => `<div class="meta"><time datetime="${p.date}">${vnDate(p.date)}</time> · ${TECH[p.tech]}${p.province ? ` · <a href="${provinceLink(p.province)}">${p.province}</a>` : ''} ${badge(p)}</div>`;
 const title = (p, tag = 'h3') => `<${tag}><a href="${link(p)}">${esc(p.title)}</a></${tag}>`;
 // Ảnh lấy từ bài nguồn (chỉ dẫn link). Ảnh hỏng thì lộ hình minh hoạ nằm bên dưới.
-const photo = (p) => p.image ? `<img src="${esc(p.image.url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.pic').classList.add('nophoto');this.remove()">` : '';
-const credit = (p) => p.image ? `<small class="credit">Ảnh: <a href="${esc(p.image.page)}" target="_blank" rel="noopener noreferrer">${esc(p.image.credit)}</a></small>` : '';
+// Địa chỉ ảnh không tải được trên máy người xem, app.js ghi vào đây.
+export const broken = new Set();
+const hasPhoto = (p) => Boolean(p.image) && !broken.has(p.image.url);
+// Tin chính ưu tiên tin có ảnh thật, không có thì lấy tin đầu danh sách.
+const pickLead = (list) => list.find((p) => p.day === list[0].day && hasPhoto(p)) || list.find(hasPhoto) || list[0];
+const photo = (p) => hasPhoto(p) ? `<img src="${esc(p.image.url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.pic').classList.add('nophoto');this.remove()">` : '';
+const credit = (p) => hasPhoto(p) ? `<small class="credit">Ảnh: <a href="${esc(p.image.page)}" target="_blank" rel="noopener noreferrer">${esc(p.image.credit)}</a></small>` : '';
 const thumb = (p) => `<div class="pic"><a class="thumb" href="${link(p)}" tabindex="-1" aria-hidden="true">${art(p)}${photo(p)}</a>${credit(p)}</div>`;
 const head = (text, href) => `<h2 class="sec">${href ? `<a href="${href}">${esc(text)} »</a>` : esc(text)}</h2>`;
 const item = (p) => `<article class="item">${thumb(p)}<div>${title(p)}${meta(p)}<p>${esc(p.summary)}</p></div></article>`;
@@ -74,11 +79,14 @@ export const flatten = (days) => days.slice(0, MAX_DAYS).flatMap((d) => d.posts.
 
 function home(posts) {
   if (!posts.length) return '<p class="note">Chưa có tin.</p>';
-  const [lead, ...rest] = posts;
+  const lead = pickLead(posts);
+  const rest = posts.filter((p) => p !== lead);
   const top = rest.slice(0, 4);
   const sections = Object.entries(TOPICS).map(([key, name]) => {
-    const [first, ...more] = posts.filter((p) => p.topic === key);
-    if (!first) return '';
+    const list = posts.filter((p) => p.topic === key);
+    if (!list.length) return '';
+    const first = pickLead(list);
+    const more = list.filter((p) => p !== first);
     return `<section class="block">${head(name, `#/muc/${key}`)}${title(first)}<div class="split"><div>${thumb(first)}${meta(first)}</div>
 <ul>${more.slice(0, 4).map((p) => `<li><a href="${link(p)}">${esc(p.title)}</a></li>`).join('') || `<li class="plain">${esc(first.summary)}</li>`}</ul></div></section>`;
   }).join('');
