@@ -16,7 +16,12 @@
      "url": "https://www.vietnam.vn/phat-trien-dien-mat-troi-tu-san-tu-tieu-o-mien-bac"
     }
    ],
-   "caveat": "Báo Công Thương ngày 24/11/2026 nêu 35 MW/70 MWh đã vận hành, khác con số 15 MW này."
+   "caveat": "Báo Công Thương ngày 24/11/2026 nêu 35 MW/70 MWh đã vận hành, khác con số 15 MW này.",
+   "image": {
+    "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/29/1798549486830_bess-bac-ninh.jpeg",
+    "credit": "Vietnam.vn (29/12/2026)",
+    "page": "https://www.vietnam.vn/phat-trien-dien-mat-troi-tu-san-tu-tieu-o-mien-bac"
+   }
   },
   {
    "id": "laocai-nq-ho-ngoai-luoi",
@@ -36,7 +41,12 @@
      "name": "TTXVN - Chính sách và Cuộc sống (29/12/2026)",
      "url": "https://chinhsachcuocsong.vnanet.vn/lao-cai-ho-tro-nguoi-dan-vung-cao-lap-dat-dien-mat-troi/105982.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://imgchinhsachcuocsong.vnanet.vn/MediaUpload/Medium/2026/12/29/150320-vna_potal_hdnd_tinh_lao_cai_to_chuc_ky_hop_thu_12__stand-2.jpg",
+    "credit": "TTXVN - Chính sách và Cuộc sống (29/12/2026)",
+    "page": "https://chinhsachcuocsong.vnanet.vn/lao-cai-ho-tro-nguoi-dan-vung-cao-lap-dat-dien-mat-troi/105982.html"
+   }
   },
   {
    "id": "laocai-gan-30mw-tu-san-xuat",
@@ -52,7 +62,12 @@
      "name": "Vietnam.vn (29/12/2026)",
      "url": "https://www.vietnam.vn/phat-trien-dien-mat-troi-tu-san-tu-tieu-o-mien-bac"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/29/1798549486830_bess-bac-ninh.jpeg",
+    "credit": "Vietnam.vn (29/12/2026)",
+    "page": "https://www.vietnam.vn/phat-trien-dien-mat-troi-tu-san-tu-tieu-o-mien-bac"
+   }
   },
   {
    "id": "khanhhoa-hacom-solar-gd2",
@@ -84,7 +99,12 @@
      "name": "Tuổi Trẻ (26/12/2026)",
      "url": "https://tuoitre.vn/dong-tho-nha-may-pin-va-luu-tru-nang-luong-117-trieu-usd-tai-da-nang-10026122616091522.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/tlm07942-1-1798275426374197807867-374-135-1522-2327-crop-17982759652452129804860.jpg",
+    "credit": "Tuổi Trẻ (26/12/2026)",
+    "page": "https://tuoitre.vn/dong-tho-nha-may-pin-va-luu-tru-nang-luong-117-trieu-usd-tai-da-nang-10026122616091522.htm"
+   }
   },
   {
    "id": "thainguyen-72mwp-mai-nha",
@@ -100,7 +120,12 @@
      "name": "Tạp chí Công Thương (24/12/2026)",
      "url": "https://tapchicongthuong.vn/dien-luc-thai-nguyen--thap-sang-niem-tin--khoi-nguon-khat-vong-phat-trien-576711.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://imgcdn.tapchicongthuong.vn/tcct-media/26/12/24/dsc03682_6b2cfb78798e1.jpg",
+    "credit": "Tạp chí Công Thương (24/12/2026)",
+    "page": "https://tapchicongthuong.vn/dien-luc-thai-nguyen--thap-sang-niem-tin--khoi-nguon-khat-vong-phat-trien-576711.htm"
+   }
   },
   {
    "id": "laocai-yen-binh-500mw",
@@ -133,7 +158,12 @@
      "name": "Công Thương (24/12/2026)",
      "url": "https://congthuong.vn/lam-dong-khoi-dong-hai-du-an-dien-mat-troi-noi-tong-cong-suat-187-mw-486577.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cdn-i2.congthuong.vn/resize/rVC6Y1xkWsQ3GiT8VbsyOA2/upload/2026/12/24/lam-dong-khoi-cong-png11-17404369.png",
+    "credit": "Công Thương (24/12/2026)",
+    "page": "https://congthuong.vn/lam-dong-khoi-dong-hai-du-an-dien-mat-troi-noi-tong-cong-suat-187-mw-486577.html"
+   }
   },
   {
    "id": "ninhbinh-nq48-ho-tro",
@@ -153,7 +183,8 @@
      "name": "SOLIQ (cập nhật 25/12/2026)",
      "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
     }
-   ]
+   ],
+   "image": null
   },
   {
    "id": "daklak-quy-dinh-khuyen-khich",
@@ -170,7 +201,12 @@
      "url": "https://socongthuong.daklak.gov.vn/vi/news/nang-luong/dak-lak-thong-qua-quy-dinh-khuyen-khich-phat-trien-dien-mat-troi-mai-nha-tu-san-xuat-tu-tieu-thu-va-he-thong-luu-tru-dien-6716.html"
     }
    ],
-   "caveat": "Quyết định chính thức còn chờ lãnh đạo UBND tỉnh ký ban hành."
+   "caveat": "Quyết định chính thức còn chờ lãnh đạo UBND tỉnh ký ban hành.",
+   "image": {
+    "url": "https://socongthuong.daklak.gov.vn/uploads/news/2026/anh-qd-dmtmn.jpg",
+    "credit": "Sở Công Thương Đắk Lắk (29/12/2026)",
+    "page": "https://socongthuong.daklak.gov.vn/vi/news/nang-luong/dak-lak-thong-qua-quy-dinh-khuyen-khich-phat-trien-dien-mat-troi-mai-nha-tu-san-xuat-tu-tieu-thu-va-he-thong-luu-tru-dien-6716.html"
+   }
   },
   {
    "id": "bacninh-de-xuat-thi-diem-mai-xuong",
@@ -191,7 +227,12 @@
      "url": "https://moitruong.net.vn/tiem-nang-9-000-mw-dien-mat-troi-tu-mai-nha-xuong-tai-bac-ninh-105631.html"
     }
    ],
-   "caveat": "Mới là đề xuất, chưa được chấp thuận."
+   "caveat": "Mới là đề xuất, chưa được chấp thuận.",
+   "image": {
+    "url": "https://cdn-i2.congthuong.vn/resize/1IJCJ0lMm0La2J3Ra4cGlw2/upload/2026/12/21/1797841199487-1562157059364149426-g4554945660385880361-61ecde9ce55db2fe25d24354615a7222-15503827.jpg",
+    "credit": "Công Thương (21/12/2026)",
+    "page": "https://congthuong.vn/bac-ninh-de-xuat-5-giai-phap-thao-go-diem-nghen-phat-trien-cong-nghiep-486092.html"
+   }
   },
   {
    "id": "nghean-ke-hoach-cong-so",
@@ -207,7 +248,12 @@
      "name": "Vietnam.vn (21/12/2026)",
      "url": "https://www.vietnam.vn/nghe-an-phan-dau-it-nhat-50-co-so-cong-lap-lap-dien-mat-troi-mai-nha-tu-san-xuat-tu-tieu-thu"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/21/1797851747035_ndo_br-1797842637985-3912781620493983513-3912781620493983513-be052c802b17eb5daf349175f430131a-2885-jpg.webp",
+    "credit": "Vietnam.vn (21/12/2026)",
+    "page": "https://www.vietnam.vn/nghe-an-phan-dau-it-nhat-50-co-so-cong-lap-lap-dien-mat-troi-mai-nha-tu-san-xuat-tu-tieu-thu"
+   }
   },
   {
    "id": "gialai-plei-tho-ga-2",
@@ -223,7 +269,12 @@
      "name": "Công Thương (20/12/2026)",
      "url": "https://congthuong.vn/gia-lai-dong-tho-nha-may-dien-mat-troi-noi-ket-hop-pin-luu-tru-von-450-ty-dong-485936.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cdn-i2.congthuong.vn/resize/I_FIpr7L-eaCE2hXEQRJng2/upload/2026/12/20/plei-tho-ga-12050047.png",
+    "credit": "Công Thương (20/12/2026)",
+    "page": "https://congthuong.vn/gia-lai-dong-tho-nha-may-dien-mat-troi-noi-ket-hop-pin-luu-tru-von-450-ty-dong-485936.html"
+   }
   },
   {
    "id": "hungyen-nq44-ho-tro",
@@ -243,7 +294,12 @@
      "name": "SOLIQ (cập nhật 25/12/2026)",
      "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://luatquanghuy.vn/wp-content/uploads/c-n-b-ti-p-d-n-h-ng-b-i-d-ng-t-i-a-250-000-n-1080x720.jpg",
+    "credit": "Luật Quang Huy (24/12/2026)",
+    "page": "https://luatquanghuy.vn/van-ban-phap-luat-moi/dien-mat-troi-mai-nha-hung-yen-ho-tro-toi-6-trieu-ho-tu-2027/"
+   }
   },
   {
    "id": "quangtri-hoi-nghi-dmtmn",
@@ -259,7 +315,12 @@
      "name": "Vietnam.vn (18/12/2026)",
      "url": "https://www.vietnam.vn/huong-dan-phat-trien-dien-mat-troi-mai-nha-tren-dia-ban-tinh-quang-tri"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/18/1797564342226_anh_1_20261218090705.jpeg",
+    "credit": "Vietnam.vn (18/12/2026)",
+    "page": "https://www.vietnam.vn/huong-dan-phat-trien-dien-mat-troi-mai-nha-tren-dia-ban-tinh-quang-tri"
+   }
   },
   {
    "id": "laichau-366-khach-hang",
@@ -275,7 +336,12 @@
      "name": "Vietnam.vn (17/12/2026)",
      "url": "https://www.vietnam.vn/toan-tinh-hien-co-366-khach-hang-lap-dat-he-thong-dien-mat-troi-mai-nha"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/17/1797473000547_56047928-7d0a-4ef0-9896-efa243ce497e.jpeg",
+    "credit": "Vietnam.vn (17/12/2026)",
+    "page": "https://www.vietnam.vn/toan-tinh-hien-co-366-khach-hang-lap-dat-he-thong-dien-mat-troi-mai-nha"
+   }
   },
   {
    "id": "khanhhoa-bac-ai-1",
@@ -291,7 +357,12 @@
      "name": "BNEWS/TTXVN (17/12/2026)",
      "url": "https://bnews.vn/khanh-hoa-chap-thuan-chu-truong-dau-tu-nha-may-dien-mat-troi-hon-2-800-ty-dong/467476.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://image.bnews.vn/MediaUpload/Medium/2026/12/03/112412-cum-nha-may-dien-mat-troi-phuoc-thai-tang-toc-phat-trien.jpg",
+    "credit": "BNEWS/TTXVN (17/12/2026)",
+    "page": "https://bnews.vn/khanh-hoa-chap-thuan-chu-truong-dau-tu-nha-may-dien-mat-troi-hon-2-800-ty-dong/467476.html"
+   }
   },
   {
    "id": "bacninh-382mw-mai-nha",
@@ -307,7 +378,12 @@
      "name": "Vietnam.vn (16/12/2026)",
      "url": "https://www.vietnam.vn/bac-ninh-hon-2-6-nghin-nguon-dien-mat-troi-mai-nha-da-dua-vao-van-hanh"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797388705820_hon-26-nghin-nguon-dien-mat-troi-mai-nha-da-dua-vao-van-hanh.jpeg",
+    "credit": "Vietnam.vn (16/12/2026)",
+    "page": "https://www.vietnam.vn/bac-ninh-hon-2-6-nghin-nguon-dien-mat-troi-mai-nha-da-dua-vao-van-hanh"
+   }
   },
   {
    "id": "thainguyen-bacninh-bess-g06",
@@ -324,7 +400,12 @@
      "url": "https://baodauthau.vn/tang-toc-lua-chon-nha-thau-thuc-hien-goi-thau-bess-post216203.html"
     }
    ],
-   "caveat": "Gói thầu dùng chung cho Bắc Ninh và Thái Nguyên."
+   "caveat": "Gói thầu dùng chung cho Bắc Ninh và Thái Nguyên.",
+   "image": {
+    "url": "https://cdn.baodauthau.vn/images/1lspCMzyYkECl15JQNbgqfho6gymfeoUvlDfZGPPd8kjVugVSu-rXyA9XIXWOQje/3.jpg.avif",
+    "credit": "Báo Đấu Thầu (22/12/2026)",
+    "page": "https://baodauthau.vn/tang-toc-lua-chon-nha-thau-thuc-hien-goi-thau-bess-post216203.html"
+   }
   },
   {
    "id": "hatinh-hien-trang-t11",
@@ -340,7 +421,12 @@
      "name": "Doanh nghiệp và Hội nhập (16/12/2026)",
      "url": "https://doanhnghiephoinhap.vn/ha-tinh-moi-khai-thac-286-chi-tieu-dien-mat-troi-mai-nha-du-dia-phat-trien-con-lon-156888.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://doanhnghiephoinhap.vn/stores/news_dataimages/2026/122026/16/20/in_social/ha-tinh-moi-khai-thac-286-chi-tieu-dien-mat-troi-mai-nha-du-dia-phat-trien-con-lon-20261216202723.jpg?randTime=1798681705",
+    "credit": "Doanh nghiệp và Hội nhập (16/12/2026)",
+    "page": "https://doanhnghiephoinhap.vn/ha-tinh-moi-khai-thac-286-chi-tieu-dien-mat-troi-mai-nha-du-dia-phat-trien-con-lon-156888.html"
+   }
   },
   {
    "id": "sonla-nq61-ho-tro",
@@ -360,7 +446,12 @@
      "name": "SOLIQ (cập nhật 25/12/2026)",
      "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cly.1cdn.vn/thumbs/1200x630/2026/12/15/son-la-ho-tro-toi-da-5-trieu-dong-moi-ho-lap-dien-mat-troi-mai-nha.webp",
+    "credit": "Công Lý (15/12/2026)",
+    "page": "https://congly.vn/son-la-ho-tro-toi-da-5-trieu-dong-moi-ho-lap-dien-mat-troi-mai-nha-552166.html"
+   }
   },
   {
    "id": "thanhhoa-nq-ho-tro-10-trieu",
@@ -380,7 +471,12 @@
      "name": "Dân trí (16/12/2026)",
      "url": "https://dantri.com.vn/kinh-doanh/thanh-hoa-ho-tro-toi-da-10-trieu-dongho-dan-lap-dien-mat-troi-mai-nha-20261215212528866.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cdn-i2.congthuong.vn/resize/K-SzMMJcYIkcm_NzAb2P7w2/upload/2026/12/15/a3-13062359.jpg",
+    "credit": "Công Thương (15/12/2026)",
+    "page": "https://congthuong.vn/thanh-hoa-ho-tro-toi-da-10-trieu-ho-dan-lap-dien-mat-troi-mai-nha-485246.html"
+   }
   },
   {
    "id": "hanoi-trien-khai-nq100",
@@ -396,7 +492,12 @@
      "name": "Soha (16/12/2026)",
      "url": "https://soha.vn/ha-noi-trien-khai-chinh-sach-ho-tro-lap-dat-dien-mat-troi-mai-nha-198261216211745332.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://sohanews.sohacdn.com/thumb_w/1200/160588918557773824/2026/12/16/avatar1797430649421-17974306499951705026173.jpeg",
+    "credit": "Soha (16/12/2026)",
+    "page": "https://soha.vn/ha-noi-trien-khai-chinh-sach-ho-tro-lap-dat-dien-mat-troi-mai-nha-198261216211745332.htm"
+   }
   },
   {
    "id": "langson-du-thao-ho-tro",
@@ -417,7 +518,8 @@
      "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
     }
    ],
-   "caveat": "HĐND tỉnh chưa thông qua. Mức 4 triệu đồng chỉ thấy ở nguồn tổng hợp của doanh nghiệp."
+   "caveat": "HĐND tỉnh chưa thông qua. Mức 4 triệu đồng chỉ thấy ở nguồn tổng hợp của doanh nghiệp.",
+   "image": null
   },
   {
    "id": "ninhbinh-bess-13-tram",
@@ -437,7 +539,12 @@
      "name": "Báo Xây Dựng (11/12/2026)",
      "url": "https://baoxaydung.vn/mien-bac-lap-pin-luu-tru-de-giam-ap-luc-dien-gio-cao-diem-192261210170624054.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://baoxaydung.mediacdn.vn/thumb_w/1200/603483875699699712/2026/12/10/2aoboriwtqthfa6t6iknglx5j0stzsczzwjd942c-1796896855027452375025-0-50-732-1221-crop-17968971600932041989268.jpg",
+    "credit": "Báo Xây Dựng (11/12/2026)",
+    "page": "https://baoxaydung.vn/mien-bac-lap-pin-luu-tru-de-giam-ap-luc-dien-gio-cao-diem-192261210170624054.htm"
+   }
   },
   {
    "id": "hue-nq-ho-tro-3-trieu",
@@ -453,7 +560,12 @@
      "name": "Công Thương - phỏng vấn Giám đốc Sở Công Thương Huế (12/12/2026)",
      "url": "https://congthuong.vn/thanh-pho-hue-ho-tro-ho-gia-dinh-lap-dat-dien-mat-troi-mai-nha-484896.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cdn-i2.congthuong.vn/resize/1IJCJ0lMm0LZ8ku3ZC8KCA2/upload/2026/12/12/2aoboqwfsniza80dc1aglzlhtgcc6r59rmm77m1o-15252448-15325520.jpg",
+    "credit": "Công Thương - phỏng vấn Giám đốc Sở Công Thương Huế (12/12/2026)",
+    "page": "https://congthuong.vn/thanh-pho-hue-ho-tro-ho-gia-dinh-lap-dat-dien-mat-troi-mai-nha-484896.html"
+   }
   },
   {
    "id": "tuyenquang-nq67-ho-tro",
@@ -473,7 +585,12 @@
      "name": "Thanh Niên (12/12/2026)",
      "url": "https://thanhnien.vn/tuyen-quang-ho-tro-toi-18-trieu-dong-lap-dien-mat-troi-chi-tien-sau-15-ngay-185261212161909826.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cdn.baotuyenquang.com.vn/w1200/4028eaa4679b32c401679c0c74382a7e/122026/anh-mh_20261211110836.jpg",
+    "credit": "Báo Tuyên Quang (11/12/2026)",
+    "page": "https://baotuyenquang.com.vn/chinh-sach-voi-cuoc-song/202612/tuyen-quang-ho-tro-kinh-phi-lap-dat-dien-mat-troi-mai-nha-giai-doan-20272030-72a06ab/"
+   }
   },
   {
    "id": "daklak-nq-41-ho-chua-co-dien",
@@ -489,7 +606,12 @@
      "name": "Sở Công Thương Đắk Lắk (19/12/2026)",
      "url": "https://socongthuong.daklak.gov.vn/vi/news/nang-luong/dak-lak-ban-hanh-chinh-sach-ho-tro-ho-gia-dinh-chua-su-dung-dien-luoi-quoc-gia-lap-dat-he-thong-dien-mat-troi-mai-nha-co-luu-tru-dien-6684.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://socongthuong.daklak.gov.vn/uploads/news/2026/image_72.png",
+    "credit": "Sở Công Thương Đắk Lắk (19/12/2026)",
+    "page": "https://socongthuong.daklak.gov.vn/vi/news/nang-luong/dak-lak-ban-hanh-chinh-sach-ho-tro-ho-gia-dinh-chua-su-dung-dien-luoi-quoc-gia-lap-dat-he-thong-dien-mat-troi-mai-nha-co-luu-tru-dien-6684.html"
+   }
   },
   {
    "id": "phutho-nq39-ho-tro",
@@ -509,7 +631,12 @@
      "name": "SOLIQ (cập nhật 25/12/2026)",
      "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://baophutho.vn/thumbnail/news/dien-mat-troi-b-w720t0-di2651d221d6153836t11000l1-221d6153834t1108.webp",
+    "credit": "Báo Phú Thọ (26/12/2026)",
+    "page": "https://baophutho.vn/dien-mat-troi-bai-toan-xanh-hoa-tu-cong-so-toi-nha-may-266986.htm"
+   }
   },
   {
    "id": "nghean-nq-ho-tro-4-trieu",
@@ -529,7 +656,12 @@
      "name": "Thương hiệu và Công luận (27/12/2026)",
      "url": "https://thuonghieucongluan.com.vn/nghe-an-ho-tro-nguoi-dan-lap-dien-mat-troi-mai-nha-muc-toi-da-4-trieu-dong-a346544.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/10/1796909322017_dmn-17528269681211389904375_6b1aa57ddc797.jpeg",
+    "credit": "Vietnam.vn (10/12/2026)",
+    "page": "https://www.vietnam.vn/nghe-an-ho-tro-toi-da-4-trieu-dong-cho-ho-gia-dinh-lap-dat-dien-mat-troi-mai-nha-va-he-thong-luu-tru-dien"
+   }
   },
   {
    "id": "danang-nq-ho-tro-6-trieu",
@@ -549,7 +681,12 @@
      "name": "Vietnam.vn (10/12/2026)",
      "url": "https://www.vietnam.vn/da-nang-danh-240-ty-dong-ho-tro-phat-trien-dien-mat-troi-mai-nha"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://premedia.vneconomy.vn/files/uploads/2026/12/11/272cde6151934ad9b29178a5d1d6d425-143020.png?w=1200&h=630&mode=crop",
+    "credit": "VnEconomy (11/12/2026)",
+    "page": "https://vneconomy.vn/da-nang-thong-qua-nghi-quyet-ve-chinh-sach-ho-tro-lap-dien-mat-troi-mai-nha.htm"
+   }
   },
   {
    "id": "quangngai-nq-ho-tro-4-trieu",
@@ -565,7 +702,12 @@
      "name": "Tuổi Trẻ (10/12/2026)",
      "url": "https://tuoitre.vn/ho-dan-o-quang-ngai-lap-dien-mat-troi-tu-nam-2027-duoc-ho-tro-den-4-trieu-dong-100261210110336029.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/10/quang-ngai-dien-mat-troi-ap-mai-17968750430221981457835-0-0-633-1209-crop-1796875249754798322471.png",
+    "credit": "Tuổi Trẻ (10/12/2026)",
+    "page": "https://tuoitre.vn/ho-dan-o-quang-ngai-lap-dien-mat-troi-tu-nam-2027-duoc-ho-tro-den-4-trieu-dong-100261210110336029.htm"
+   }
   },
   {
    "id": "gialai-nq-107-nong-nghiep",
@@ -582,7 +724,12 @@
      "url": "https://baogialai.com.vn/gia-lai-va-cac-dia-phuong-trien-khai-chinh-sach-ho-tro-dien-mat-troi-ra-sao-post609386.html"
     }
    ],
-   "caveat": "Chỉ áp dụng cho tổ chức, cá nhân trực tiếp sản xuất nông nghiệp ở khu vực chưa có điện lưới quốc gia."
+   "caveat": "Chỉ áp dụng cho tổ chức, cá nhân trực tiếp sản xuất nông nghiệp ở khu vực chưa có điện lưới quốc gia.",
+   "image": {
+    "url": "https://cdn.baogialai.com.vn/images/pNlOA0he76GYjrhFBISitWxtcsOy9QC29Hp3lomMMZN877_gPRiL6U2SCI1kJXPfd0t0u-XsXhat6vAuxneyjQ/dien-mat-troi-mai-nha.jpg.avif",
+    "credit": "Báo Gia Lai (21/12/2026)",
+    "page": "https://baogialai.com.vn/gia-lai-va-cac-dia-phuong-trien-khai-chinh-sach-ho-tro-dien-mat-troi-ra-sao-post609386.html"
+   }
   },
   {
    "id": "haiphong-nq61-ho-tro",
@@ -606,7 +753,12 @@
      "name": "SOLIQ (cập nhật 25/12/2026)",
      "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://bhd.1cdn.vn/thumbs/1200x630/2026/12/09/bieu-quyet-e18d8a860332c0782f5a95069df9a5eb.jpg",
+    "credit": "Báo Hải Phòng (09/12/2026)",
+    "page": "https://baohaiphong.vn/ho-tro-2-4-trieu-dong-ho-lap-dat-dien-mat-troi-trong-nam-2027-560508.html"
+   }
   },
   {
    "id": "caobang-nq51-ho-tro",
@@ -623,7 +775,8 @@
      "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
     }
    ],
-   "caveat": "Nguồn là trang của doanh nghiệp lắp đặt; chưa mở được văn bản gốc."
+   "caveat": "Nguồn là trang của doanh nghiệp lắp đặt; chưa mở được văn bản gốc.",
+   "image": null
   },
   {
    "id": "hatinh-nq-35-ho-tro",
@@ -644,7 +797,12 @@
      "url": "https://thuonghieucongluan.com.vn/ha-tinh-ban-hanh-nghi-quyet-quy-dinh-chinh-sach-ho-tro-ho-dan-lap-dat-dien-mat-troi-a346190.html"
     }
    ],
-   "caveat": "Hai báo đăng nội dung gần giống nhau; chưa mở được văn bản gốc."
+   "caveat": "Hai báo đăng nội dung gần giống nhau; chưa mở được văn bản gốc.",
+   "image": {
+    "url": "https://mtcs.1cdn.vn/thumbs/600x315/2026/12/23/1798009238819_1984448608112228668_7490402945803566149_c04dd8f165d4cdf6160e8dfef9bfc8f8.jpg",
+    "credit": "Môi trường và Cuộc sống (23/12/2026)",
+    "page": "https://moitruong.net.vn/ha-tinh-ho-tro-toi-da-4-trieu-dong-ho-lap-dien-mat-troi-mai-nha-105690.html"
+   }
   },
   {
    "id": "hcm-nq-ho-tro-dmtmn",
@@ -665,7 +823,12 @@
      "url": "https://tuoitre.vn/lap-dat-dien-mat-troi-mai-nha-tai-tphcm-duoc-ho-tro-toi-12-trieu-dong-nguoi-dan-quyet-xuong-tien-100261229115253839.htm"
     }
    ],
-   "caveat": "Không phải hộ nào cũng được cấp tiền: chỉ một số nhóm đối tượng. Các hộ khác được hỗ trợ kỹ thuật và tự đầu tư."
+   "caveat": "Không phải hộ nào cũng được cấp tiền: chỉ một số nhóm đối tượng. Các hộ khác được hỗ trợ kỹ thuật và tự đầu tư.",
+   "image": {
+    "url": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/9/hinh-sach-tro-giup-khach-hang-phat-trien-dien-mat-troi-mai-nha-tang-kha-nang-cung-ung-dien-anh-evnhcmc-17804044218881053989252-0-5-496-799-crop-1796805957685273151057.jpg",
+    "credit": "Thanh Niên (09/12/2026)",
+    "page": "https://thanhnien.vn/tphcm-ho-tro-den-35-trieu-dong-ho-lap-dien-mat-troi-mai-nha-185261209154800071.htm"
+   }
   },
   {
    "id": "tayninh-nq-85-ho-tro-dmtmn",
@@ -685,7 +848,12 @@
      "name": "SOLIQ (cập nhật 12/2026)",
      "url": "https://soliq.com.vn/ho-tro-lap-dien-mat-troi"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://baovephapluat.vn/data/images/0/2026/12/14/ducnlt/1-2.jpg?w=400",
+    "credit": "Bảo vệ Pháp luật (14/12/2026)",
+    "page": "https://baovephapluat.vn/chuyen-doi-xanh-tiet-kiem-nang-luong/tay-ninh-ho-tro-toi-da-6-trieu-dong-ho-lap-dien-mat-troi-mai-nha-212069.html"
+   }
   },
   {
    "id": "dongthap-de-xuat-500mw-bo-bao",
@@ -702,7 +870,8 @@
      "url": "https://tuoitre.vn/dong-thap-de-xuat-bo-sung-500mw-dien-mat-troi-tren-bo-bao-vung-nuoi-thuy-san-100261209073101453.htm"
     }
    ],
-   "caveat": "Mới là đề xuất, chưa được bổ sung vào quy hoạch."
+   "caveat": "Mới là đề xuất, chưa được bổ sung vào quy hoạch.",
+   "image": null
   },
   {
    "id": "quangninh-nq-ho-tro-6-trieu",
@@ -722,7 +891,12 @@
      "name": "Tuổi Trẻ (09/12/2026)",
      "url": "https://tuoitre.vn/nguoi-dan-lap-dien-mat-troi-duoc-hai-phong-quang-ninh-ho-tro-bao-nhieu-tien-100261209101929216.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/9/dien-mai-nha-17967858316362115922833-282-0-1334-2010-crop-17967861603731968164073.jpg",
+    "credit": "Tuổi Trẻ (09/12/2026)",
+    "page": "https://tuoitre.vn/nguoi-dan-lap-dien-mat-troi-duoc-hai-phong-quang-ninh-ho-tro-bao-nhieu-tien-100261209101929216.htm"
+   }
   },
   {
    "id": "ninhbinh-ho-dan-lap-bess",
@@ -738,7 +912,12 @@
      "name": "Diễn đàn Doanh nghiệp (08/12/2026)",
      "url": "https://diendandoanhnghiep.vn/ninh-binh-khoi-thong-hanh-lang-phap-ly-but-pha-dien-mat-troi-mai-nha-10188621.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://dddn.1cdn.vn/thumbs/1200x630/2026/12/07/1.jpg",
+    "credit": "Diễn đàn Doanh nghiệp (08/12/2026)",
+    "page": "https://diendandoanhnghiep.vn/ninh-binh-khoi-thong-hanh-lang-phap-ly-but-pha-dien-mat-troi-mai-nha-10188621.html"
+   }
   },
   {
    "id": "vinhlong-dmt-tra-vinh-gd2-bess",
@@ -754,7 +933,12 @@
      "name": "Báo Đầu tư (08/12/2026)",
      "url": "https://baodautu.vn/trungnam-group-dau-tu-hon-4123-ty-dong-vao-hai-du-an-nang-luong-tai-tao-tai-vinh-long-d756453.html"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://media.baodautu.vn/thumb_x470x250/Images/thanhhuong/2026/12/08/trungnam-group-dau-tu-hon-4123-ty-dong-vao-hai-du-an-nang-luong-tai-tao-tai-vinh-long1796701700.jpg",
+    "credit": "Báo Đầu tư (08/12/2026)",
+    "page": "https://baodautu.vn/trungnam-group-dau-tu-hon-4123-ty-dong-vao-hai-du-an-nang-luong-tai-tao-tai-vinh-long-d756453.html"
+   }
   },
   {
    "id": "angiang-dau-noi-dmt-an-giang-an-cu",
@@ -770,7 +954,12 @@
      "name": "Tạp chí Công Thương (16/12/2026)",
      "url": "https://tapchicongthuong.vn/phe-duyet-dieu-chinh-cap-nhat-phuong-an-dau-noi-du-an-nha-may-dien-mat-troi-an-giang-va-an-cu-574632.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://imgcdn.tapchicongthuong.vn/tcct-media/26/12/16/dien-mat-troi-compre-1785220226079210036182_6b222c62c7178.jpg",
+    "credit": "Tạp chí Công Thương (16/12/2026)",
+    "page": "https://tapchicongthuong.vn/phe-duyet-dieu-chinh-cap-nhat-phuong-an-dau-noi-du-an-nha-may-dien-mat-troi-an-giang-va-an-cu-574632.htm"
+   }
   },
   {
    "id": "khanhhoa-hoa-son-suoi-ong-4",
@@ -786,7 +975,12 @@
      "name": "Vietstock (18/12/2026)",
      "url": "https://vietstock.vn/2026/12/hai-ong-lon-cung-dat-so-bo-nang-luc-tai-dien-mat-troi-hoa-son-suoi-ong-4-o-khanh-hoa-768-1525096.htm"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://image.vietstock.vn/2026/12/18/tn04_06173.jpg",
+    "credit": "Vietstock (18/12/2026)",
+    "page": "https://vietstock.vn/2026/12/hai-ong-lon-cung-dat-so-bo-nang-luc-tai-dien-mat-troi-hoa-son-suoi-ong-4-o-khanh-hoa-768-1525096.htm"
+   }
   },
   {
    "id": "phutho-29-toa-nha-cong-so",
@@ -802,7 +996,12 @@
      "name": "Vietnam.vn/Nhà báo và Công luận (04/12/2026)",
      "url": "https://www.vietnam.vn/phu-tho-dau-tu-hon-77-ty-dong-lap-dat-dien-mat-troi-mai-nha-cho-29-toa-nha-cong-so-cap-tinh"
     }
-   ]
+   ],
+   "image": {
+    "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/04/1796379625812_clo_br_1796376237545-1226167176369617163-1226167176369617163-dcbaebac236d80b63b1cbe4f14e49052-877-jpg.webp",
+    "credit": "Vietnam.vn/Nhà báo và Công luận (04/12/2026)",
+    "page": "https://www.vietnam.vn/phu-tho-dau-tu-hon-77-ty-dong-lap-dat-dien-mat-troi-mai-nha-cho-29-toa-nha-cong-so-cap-tinh"
+   }
   },
   {
    "id": "hanoi-evnhanoi-micro-kit-ban-cong",
@@ -819,7 +1018,12 @@
      "url": "https://tienphong.vn/evnhanoi-ho-tro-lap-dien-mat-troi-ban-cong-cho-ho-dan-post1899702.tpo"
     }
    ],
-   "caveat": "Chưa thấy tin xác nhận đã lắp xong."
+   "caveat": "Chưa thấy tin xác nhận đã lắp xong.",
+   "image": {
+    "url": "https://cdn.tienphong.vn/images/BFvrzLmltySqbL0RYrKnNwQFmiE_Im0FfAmQMEVa6FgYcw1OBFcLaN0HBtDfbHS0/word-mux5fg.png.avif",
+    "credit": "Tiền Phong (03/12/2026)",
+    "page": "https://tienphong.vn/evnhanoi-ho-tro-lap-dien-mat-troi-ban-cong-cho-ho-dan-post1899702.tpo"
+   }
   }
  ]
 }

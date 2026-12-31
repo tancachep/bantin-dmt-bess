@@ -1,144 +1,167 @@
 {
-  "date": "2026-12-30",
-  "note": "",
-  "checkedAt": "07:05",
-  "posts": [
+ "date": "2026-12-30",
+ "note": "",
+ "checkedAt": "07:05",
+ "posts": [
+  {
+   "id": "qhd8-tien-do-5",
+   "date": "2026-12-29",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Nguồn điện mới vận hành đạt 5% Quy hoạch điện VIII điều chỉnh",
+   "summary": "Vietstock dẫn báo cáo của Bộ Công Thương trong Thông báo 646/TB-VPCP: tổng công suất nguồn điện đã vận hành mới đạt 5%, khối lượng lưới điện đạt 28,6%. Chậm tiến độ nguồn và lưới có thể gây thiếu điện, nhất là ở miền Bắc trước năm 2030.",
+   "status": "single",
+   "visual": {
+    "type": "bars",
+    "title": "Tiến độ so với Quy hoạch điện VIII điều chỉnh (%)",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Nguồn điện",
+      "value": 5
+     },
+     {
+      "label": "Lưới điện",
+      "value": 28.6
+     }
+    ]
+   },
+   "sources": [
     {
-      "id": "qhd8-tien-do-5",
-      "date": "2026-12-29",
-      "topic": "chinh-sach",
-      "tech": "both",
-      "title": "Nguồn điện mới vận hành đạt 5% Quy hoạch điện VIII điều chỉnh",
-      "summary": "Vietstock dẫn báo cáo của Bộ Công Thương trong Thông báo 646/TB-VPCP: tổng công suất nguồn điện đã vận hành mới đạt 5%, khối lượng lưới điện đạt 28,6%. Chậm tiến độ nguồn và lưới có thể gây thiếu điện, nhất là ở miền Bắc trước năm 2030.",
-      "status": "single",
-      "visual": {
-        "type": "bars",
-        "title": "Tiến độ so với Quy hoạch điện VIII điều chỉnh (%)",
-        "unit": "%",
-        "bars": [
-          {
-            "label": "Nguồn điện",
-            "value": 5
-          },
-          {
-            "label": "Lưới điện",
-            "value": 28.6
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Vietstock (29/12/2026)",
-          "url": "https://vietstock.vn/2026/12/nguon-dien-van-hanh-moi-chiem-5-quy-hoach-dien-viii-dieu-chinh-yeu-cau-siet-tien-do-loat-du-an-trong-diem-768-1528689.htm"
-        }
-      ]
-    },
-    {
-      "id": "thainguyen-ho-tro", "province": "Thái Nguyên",
-      "date": "2026-12-29",
-      "topic": "chinh-sach",
-      "tech": "both",
-      "title": "Thái Nguyên hỗ trợ hộ nghèo, cận nghèo lắp điện mặt trời có lưu trữ",
-      "summary": "HĐND tỉnh thông qua nghị quyết ngày 29/12. Hộ cận nghèo được 5 triệu đồng, hộ nghèo và hộ chưa có điện lưới quốc gia được 10 triệu đồng, không vượt chi phí thực tế. Dự kiến khoảng 3.296 hộ, kinh phí 25,765 tỷ đồng, thực hiện đến năm 2030.",
-      "status": "confirmed",
-      "visual": {
-        "type": "bars",
-        "title": "Mức hỗ trợ mỗi hộ (triệu đồng)",
-        "unit": " tr",
-        "bars": [
-          {
-            "label": "Cận nghèo",
-            "value": 5
-          },
-          {
-            "label": "Nghèo, chưa có lưới",
-            "value": 10
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Đại biểu Nhân dân (29/12/2026)",
-          "url": "https://daibieunhandan.vn/hdnd-tinh-thai-nguyen-thong-qua-5-nghi-quyet-tai-ky-hop-thu-muoi-ba-10449587.html"
-        },
-        {
-          "name": "Tiền Phong (29/12/2026)",
-          "url": "https://tienphong.vn/thai-nguyen-thong-qua-chinh-sach-ho-tro-tu-5-10-trieu-dongho-lap-dien-mat-troi-post1907281.tpo"
-        }
-      ]
-    },
-    {
-      "id": "thanhhoa-dmtmn", "province": "Thanh Hóa",
-      "date": "2026-12-29",
-      "topic": "thi-truong",
-      "tech": "pv",
-      "title": "Thanh Hóa mới khai thác khoảng 15% tiềm năng điện mặt trời mái nhà",
-      "summary": "Tỉnh có gần 2.000 hệ thống, tổng khoảng 172,7 MWp, tiềm năng ước khoảng 843 MWp. Mục tiêu thêm khoảng 75 MW mỗi năm đến 2030. Trong tháng 1/2027, Điện lực Thanh Hóa phải công bố khả năng lưới theo khu vực, Sở Công Thương ra sổ tay hướng dẫn.",
-      "status": "single",
-      "visual": {
-        "type": "stat",
-        "value": "172,7",
-        "unit": "MWp",
-        "caption": "Đã lắp, trên tiềm năng ước khoảng 843 MWp"
-      },
-      "sources": [
-        {
-          "name": "Công lý (tin ngày 29/12/2026)",
-          "url": "https://congly.vn/thanh-hoa-co-gan-2-000-he-thong-dien-mat-troi-mai-nha-554117.html"
-        }
-      ]
-    },
-    {
-      "id": "daklak-krong-hnang-noi", "province": "Đắk Lắk",
-      "date": "2026-12-29",
-      "topic": "du-an",
-      "tech": "both",
-      "title": "Đắk Lắk chấp thuận điện mặt trời nổi Krông H’năng 100 MW kèm BESS",
-      "summary": "Nhà đầu tư là CTCP Năng lượng XCE, lắp pin lưu trữ 10 MW/20 MWh. Dự án dùng 123,1 ha, chủ yếu là mặt nước hồ thủy điện, vốn khoảng 1.899 tỷ đồng, hoàn thành không quá quý III/2029.",
-      "status": "single",
-      "visual": {
-        "type": "stat",
-        "value": "100",
-        "unit": "MW",
-        "caption": "Kèm BESS 10 MW/20 MWh"
-      },
-      "sources": [
-        {
-          "name": "Công Thương (29/12/2026)",
-          "url": "https://congthuong.vn/dak-lak-gan-10-900-ty-dong-dau-tu-2-du-an-dien-gio-dien-mat-troi-487226.html"
-        }
-      ]
-    },
-    {
-      "id": "gia-lithium-2812",
-      "date": "2026-12-28",
-      "topic": "thi-truong",
-      "tech": "bess",
-      "title": "Lithium carbonate tại Trung Quốc giảm còn 88.600 NDT/tấn",
-      "summary": "Theo SMM, giá loại dùng cho pin ngày 28/12 giảm 2.800 NDT/tấn (3,1%) trong một ngày, và giảm khoảng 5% so với mức 93.250 NDT/tấn ngày 24/12.",
-      "caveat": "Đây là giá nguyên liệu, không phải giá cell hay hệ BESS.",
-      "status": "single",
-      "visual": {
-        "type": "bars",
-        "title": "Lithium carbonate loại pin (NDT/tấn)",
-        "unit": "",
-        "bars": [
-          {
-            "label": "24/12",
-            "value": 93250
-          },
-          {
-            "label": "28/12",
-            "value": 88600
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "SMM (29/12/2026)",
-          "url": "https://news.metal.com/newscontent/FUFLLRIE46SKNI3LXI7LIOCWKK6TSDYAJ2I3USQ-china-lithium-converter-losses-widen-as-carbonate-falls"
-        }
-      ]
+     "name": "Vietstock (29/12/2026)",
+     "url": "https://vietstock.vn/2026/12/nguon-dien-van-hanh-moi-chiem-5-quy-hoach-dien-viii-dieu-chinh-yeu-cau-siet-tien-do-loat-du-an-trong-diem-768-1528689.htm"
     }
-  ]
+   ],
+   "image": {
+    "url": "https://image.vietstock.vn/2026/12/29/20261229_PTT_ava.png",
+    "credit": "Vietstock (29/12/2026)",
+    "page": "https://vietstock.vn/2026/12/nguon-dien-van-hanh-moi-chiem-5-quy-hoach-dien-viii-dieu-chinh-yeu-cau-siet-tien-do-loat-du-an-trong-diem-768-1528689.htm"
+   }
+  },
+  {
+   "id": "thainguyen-ho-tro",
+   "province": "Thái Nguyên",
+   "date": "2026-12-29",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Thái Nguyên hỗ trợ hộ nghèo, cận nghèo lắp điện mặt trời có lưu trữ",
+   "summary": "HĐND tỉnh thông qua nghị quyết ngày 29/12. Hộ cận nghèo được 5 triệu đồng, hộ nghèo và hộ chưa có điện lưới quốc gia được 10 triệu đồng, không vượt chi phí thực tế. Dự kiến khoảng 3.296 hộ, kinh phí 25,765 tỷ đồng, thực hiện đến năm 2030.",
+   "status": "confirmed",
+   "visual": {
+    "type": "bars",
+    "title": "Mức hỗ trợ mỗi hộ (triệu đồng)",
+    "unit": " tr",
+    "bars": [
+     {
+      "label": "Cận nghèo",
+      "value": 5
+     },
+     {
+      "label": "Nghèo, chưa có lưới",
+      "value": 10
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "Đại biểu Nhân dân (29/12/2026)",
+     "url": "https://daibieunhandan.vn/hdnd-tinh-thai-nguyen-thong-qua-5-nghi-quyet-tai-ky-hop-thu-muoi-ba-10449587.html"
+    },
+    {
+     "name": "Tiền Phong (29/12/2026)",
+     "url": "https://tienphong.vn/thai-nguyen-thong-qua-chinh-sach-ho-tro-tu-5-10-trieu-dongho-lap-dien-mat-troi-post1907281.tpo"
+    }
+   ],
+   "image": {
+    "url": "https://dbnd.1cdn.vn/thumbs/1200x630/2026/12/29/1798514657816_4257479408591414275_4257479408591414275_0fd9081c34af5f400de4e6ece8d401a6.jpg",
+    "credit": "Đại biểu Nhân dân (29/12/2026)",
+    "page": "https://daibieunhandan.vn/hdnd-tinh-thai-nguyen-thong-qua-5-nghi-quyet-tai-ky-hop-thu-muoi-ba-10449587.html"
+   }
+  },
+  {
+   "id": "thanhhoa-dmtmn",
+   "province": "Thanh Hóa",
+   "date": "2026-12-29",
+   "topic": "thi-truong",
+   "tech": "pv",
+   "title": "Thanh Hóa mới khai thác khoảng 15% tiềm năng điện mặt trời mái nhà",
+   "summary": "Tỉnh có gần 2.000 hệ thống, tổng khoảng 172,7 MWp, tiềm năng ước khoảng 843 MWp. Mục tiêu thêm khoảng 75 MW mỗi năm đến 2030. Trong tháng 1/2027, Điện lực Thanh Hóa phải công bố khả năng lưới theo khu vực, Sở Công Thương ra sổ tay hướng dẫn.",
+   "status": "single",
+   "visual": {
+    "type": "stat",
+    "value": "172,7",
+    "unit": "MWp",
+    "caption": "Đã lắp, trên tiềm năng ước khoảng 843 MWp"
+   },
+   "sources": [
+    {
+     "name": "Công lý (tin ngày 29/12/2026)",
+     "url": "https://congly.vn/thanh-hoa-co-gan-2-000-he-thong-dien-mat-troi-mai-nha-554117.html"
+    }
+   ],
+   "image": {
+    "url": "https://cly.1cdn.vn/thumbs/1200x630/2026/12/29/dienmai.jpg",
+    "credit": "Công lý (tin ngày 29/12/2026)",
+    "page": "https://congly.vn/thanh-hoa-co-gan-2-000-he-thong-dien-mat-troi-mai-nha-554117.html"
+   }
+  },
+  {
+   "id": "daklak-krong-hnang-noi",
+   "province": "Đắk Lắk",
+   "date": "2026-12-29",
+   "topic": "du-an",
+   "tech": "both",
+   "title": "Đắk Lắk chấp thuận điện mặt trời nổi Krông H’năng 100 MW kèm BESS",
+   "summary": "Nhà đầu tư là CTCP Năng lượng XCE, lắp pin lưu trữ 10 MW/20 MWh. Dự án dùng 123,1 ha, chủ yếu là mặt nước hồ thủy điện, vốn khoảng 1.899 tỷ đồng, hoàn thành không quá quý III/2029.",
+   "status": "single",
+   "visual": {
+    "type": "stat",
+    "value": "100",
+    "unit": "MW",
+    "caption": "Kèm BESS 10 MW/20 MWh"
+   },
+   "sources": [
+    {
+     "name": "Công Thương (29/12/2026)",
+     "url": "https://congthuong.vn/dak-lak-gan-10-900-ty-dong-dau-tu-2-du-an-dien-gio-dien-mat-troi-487226.html"
+    }
+   ],
+   "image": {
+    "url": "https://cdn-i2.congthuong.vn/resize/rVC6Y1xkWsQm6e-2Vx6RCw2/upload/2026/12/29/dg1-17101944.png",
+    "credit": "Công Thương (29/12/2026)",
+    "page": "https://congthuong.vn/dak-lak-gan-10-900-ty-dong-dau-tu-2-du-an-dien-gio-dien-mat-troi-487226.html"
+   }
+  },
+  {
+   "id": "gia-lithium-2812",
+   "date": "2026-12-28",
+   "topic": "thi-truong",
+   "tech": "bess",
+   "title": "Lithium carbonate tại Trung Quốc giảm còn 88.600 NDT/tấn",
+   "summary": "Theo SMM, giá loại dùng cho pin ngày 28/12 giảm 2.800 NDT/tấn (3,1%) trong một ngày, và giảm khoảng 5% so với mức 93.250 NDT/tấn ngày 24/12.",
+   "caveat": "Đây là giá nguyên liệu, không phải giá cell hay hệ BESS.",
+   "status": "single",
+   "visual": {
+    "type": "bars",
+    "title": "Lithium carbonate loại pin (NDT/tấn)",
+    "unit": "",
+    "bars": [
+     {
+      "label": "24/12",
+      "value": 93250
+     },
+     {
+      "label": "28/12",
+      "value": 88600
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "SMM (29/12/2026)",
+     "url": "https://news.metal.com/newscontent/FUFLLRIE46SKNI3LXI7LIOCWKK6TSDYAJ2I3USQ-china-lithium-converter-losses-widen-as-carbonate-falls"
+    }
+   ]
+  }
+ ]
 }

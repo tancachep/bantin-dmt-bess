@@ -1,53 +1,64 @@
 {
-  "date": "2026-12-29",
-  "note": "",
-  "checkedAt": "07:05",
-  "posts": [
+ "date": "2026-12-29",
+ "note": "",
+ "checkedAt": "07:05",
+ "posts": [
+  {
+   "id": "han-bess-ho-gia-dinh",
+   "date": "2026-12-28",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "title": "Chính phủ đặt hạn: cơ chế BESS trước 15/1, hỗ trợ hộ lắp điện mặt trời trong tháng 1/2027",
+   "summary": "Theo kết luận của Phó Thủ tướng Thường trực Phạm Gia Túc, Bộ Công Thương phải báo cáo Thủ tướng cơ chế phát triển nhanh lưu trữ năng lượng trước ngày 15/1/2027. Chính sách hỗ trợ hộ gia đình lắp điện mặt trời tự sản xuất, tự tiêu thụ phải xong chậm nhất trong tháng 1/2027. Việc điều chỉnh Quy hoạch điện VIII được yêu cầu hoàn thành trước 31/12.",
+   "status": "confirmed",
+   "visual": {
+    "type": "stat",
+    "value": "15/1/2027",
+    "unit": "",
+    "caption": "Hạn báo cáo Thủ tướng cơ chế phát triển BESS"
+   },
+   "sources": [
     {
-      "id": "han-bess-ho-gia-dinh",
-      "date": "2026-12-28",
-      "topic": "chinh-sach",
-      "tech": "both",
-      "title": "Chính phủ đặt hạn: cơ chế BESS trước 15/1, hỗ trợ hộ lắp điện mặt trời trong tháng 1/2027",
-      "summary": "Theo kết luận của Phó Thủ tướng Thường trực Phạm Gia Túc, Bộ Công Thương phải báo cáo Thủ tướng cơ chế phát triển nhanh lưu trữ năng lượng trước ngày 15/1/2027. Chính sách hỗ trợ hộ gia đình lắp điện mặt trời tự sản xuất, tự tiêu thụ phải xong chậm nhất trong tháng 1/2027. Việc điều chỉnh Quy hoạch điện VIII được yêu cầu hoàn thành trước 31/12.",
-      "status": "confirmed",
-      "visual": {
-        "type": "stat",
-        "value": "15/1/2027",
-        "unit": "",
-        "caption": "Hạn báo cáo Thủ tướng cơ chế phát triển BESS"
-      },
-      "sources": [
-        {
-          "name": "Tuổi Trẻ (28/12/2026)",
-          "url": "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-trien-khai-cac-du-an-duong-day-truyen-tai-tang-mua-dien-ve-mien-bac-nam-2027-100261228172914279.htm"
-        },
-        {
-          "name": "Công Thương",
-          "url": "https://congthuong.vn/thuc-day-phat-trien-nguon-dien-luoi-dien-va-luu-tru-nang-luong-487059.html"
-        }
-      ]
+     "name": "Tuổi Trẻ (28/12/2026)",
+     "url": "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-trien-khai-cac-du-an-duong-day-truyen-tai-tang-mua-dien-ve-mien-bac-nam-2027-100261228172914279.htm"
     },
     {
-      "id": "daklak-srepok3-noi", "province": "Đắk Lắk",
-      "date": "2026-12-28",
-      "topic": "du-an",
-      "tech": "pv",
-      "title": "Đắk Lắk chấp thuận điện mặt trời nổi 50 MW trên hồ Srêpốk 3",
-      "summary": "UBND tỉnh ngày 28/12 chấp thuận chủ trương đầu tư và nhà đầu tư là Tổng Công ty Phát điện 3. Dự án dự kiến dùng khoảng 65 ha tại xã Ea Wer, vốn gần 1.120 tỷ đồng. Nguồn không nêu pin lưu trữ hay mốc khởi công.",
-      "status": "single",
-      "visual": {
-        "type": "stat",
-        "value": "50",
-        "unit": "MW",
-        "caption": "Vốn đầu tư gần 1.120 tỷ đồng"
-      },
-      "sources": [
-        {
-          "name": "Báo Đầu tư (28/12/2026)",
-          "url": "https://baodautu.vn/dak-lak-co-them-3-du-an-dien-hon-3378-ty-dong-d768008.html"
-        }
-      ]
+     "name": "Công Thương",
+     "url": "https://congthuong.vn/thuc-day-phat-trien-nguon-dien-luoi-dien-va-luu-tru-nang-luong-487059.html"
     }
-  ]
+   ],
+   "image": {
+    "url": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/2752026tangcuongkiemtracacthietbidientaitrambienap500kv6-20260604153922091-17984531807531685505255-100-0-1440-2560-crop-17984531990331098192995.jpg",
+    "credit": "Tuổi Trẻ (28/12/2026)",
+    "page": "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-trien-khai-cac-du-an-duong-day-truyen-tai-tang-mua-dien-ve-mien-bac-nam-2027-100261228172914279.htm"
+   }
+  },
+  {
+   "id": "daklak-srepok3-noi",
+   "province": "Đắk Lắk",
+   "date": "2026-12-28",
+   "topic": "du-an",
+   "tech": "pv",
+   "title": "Đắk Lắk chấp thuận điện mặt trời nổi 50 MW trên hồ Srêpốk 3",
+   "summary": "UBND tỉnh ngày 28/12 chấp thuận chủ trương đầu tư và nhà đầu tư là Tổng Công ty Phát điện 3. Dự án dự kiến dùng khoảng 65 ha tại xã Ea Wer, vốn gần 1.120 tỷ đồng. Nguồn không nêu pin lưu trữ hay mốc khởi công.",
+   "status": "single",
+   "visual": {
+    "type": "stat",
+    "value": "50",
+    "unit": "MW",
+    "caption": "Vốn đầu tư gần 1.120 tỷ đồng"
+   },
+   "sources": [
+    {
+     "name": "Báo Đầu tư (28/12/2026)",
+     "url": "https://baodautu.vn/dak-lak-co-them-3-du-an-dien-hon-3378-ty-dong-d768008.html"
+    }
+   ],
+   "image": {
+    "url": "https://media.baodautu.vn/thumb_x470x250/Images/thanhchung/2026/12/28/dak-lak-co-them-3-du-an-dien-hon-3378-ty-dong1798463401.jpg",
+    "credit": "Báo Đầu tư (28/12/2026)",
+    "page": "https://baodautu.vn/dak-lak-co-them-3-du-an-dien-hon-3378-ty-dong-d768008.html"
+   }
+  }
+ ]
 }

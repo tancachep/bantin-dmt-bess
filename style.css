@@ -107,3 +107,10 @@ footer.site{background:var(--soft);color:var(--ink);border-top:4px solid var(--y
 .provs a.zero{border-color:#ddd;color:var(--muted)}
 .provs a[aria-current]{background:var(--yellow);color:var(--ink)}
 .meta a{color:var(--amber);font-weight:700}
+.thumb{position:relative;border-radius:16px}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .thumb{aspect-ratio:8/5}
+.credit{display:block;font-size:11px;color:var(--muted);margin-top:3px;line-height:1.3}
+.credit a{color:inherit;text-decoration:underline}
+.cover:has(.credit):not(.nophoto) .drawn,.pic.nophoto .credit{display:none}
+.lead .thumb{aspect-ratio:16/9}

@@ -35,6 +35,8 @@ export function check(day, file) {
     if (!STATUS[p.status]) fail(`${at}: status sai`);
     if (!p.title || !p.summary) fail(`${at}: thiếu tiêu đề hoặc tóm tắt`);
     if (!p.sources?.length || p.sources.some((s) => !s.name || !/^https:\/\/[^\s"<>]+$/.test(s.url))) fail(`${at}: cần nguồn https`);
+    const im = p.image;
+    if (im && !(/^https:\/\/[^\s"<>]+$/.test(im.url || '') && /^https:\/\/[^\s"<>]+$/.test(im.page || '') && im.credit)) fail(`${at}: ảnh sai`);
     const v = p.visual;
     if (v && v.type === 'bars' && !(v.bars?.length && v.bars.every((b) => b.label && Number.isFinite(b.value) && b.value >= 0))) fail(`${at}: biểu đồ sai`);
     if (v && v.type === 'stat' && !v.value) fail(`${at}: thẻ số sai`);
@@ -60,7 +62,10 @@ const provinceLink = (name) => `#/tinh/${slug(name)}`;
 const badge = (p) => `<span class="st ${STATUS[p.status][1]}">${STATUS[p.status][0]}</span>`;
 const meta = (p) => `<div class="meta"><time datetime="${p.date}">${vnDate(p.date)}</time> · ${TECH[p.tech]}${p.province ? ` · <a href="${provinceLink(p.province)}">${p.province}</a>` : ''} ${badge(p)}</div>`;
 const title = (p, tag = 'h3') => `<${tag}><a href="${link(p)}">${esc(p.title)}</a></${tag}>`;
-const thumb = (p) => `<a class="thumb" href="${link(p)}" tabindex="-1" aria-hidden="true">${art(p)}</a>`;
+// Ảnh lấy từ bài nguồn (chỉ dẫn link). Ảnh hỏng thì lộ hình minh hoạ nằm bên dưới.
+const photo = (p) => p.image ? `<img src="${esc(p.image.url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.pic').classList.add('nophoto');this.remove()">` : '';
+const credit = (p) => p.image ? `<small class="credit">Ảnh: <a href="${esc(p.image.page)}" target="_blank" rel="noopener noreferrer">${esc(p.image.credit)}</a></small>` : '';
+const thumb = (p) => `<div class="pic"><a class="thumb" href="${link(p)}" tabindex="-1" aria-hidden="true">${art(p)}${photo(p)}</a>${credit(p)}</div>`;
 const head = (text, href) => `<h2 class="sec">${href ? `<a href="${href}">${esc(text)} »</a>` : esc(text)}</h2>`;
 const item = (p) => `<article class="item">${thumb(p)}<div>${title(p)}${meta(p)}<p>${esc(p.summary)}</p></div></article>`;
 
@@ -88,7 +93,7 @@ function article(posts, day, id) {
   if (!p) return '<p class="note">Không tìm thấy bài này. <a href="#/">Về trang chủ</a></p>';
   const related = posts.filter((x) => x.topic === p.topic && x !== p).slice(0, 4);
   return `<article class="full">${head(TOPICS[p.topic], `#/muc/${p.topic}`)}<h1>${esc(p.title)}</h1>${meta(p)}
-<p class="sapo">${esc(p.summary)}</p><figure class="cover">${art(p)}<figcaption>Hình minh hoạ, không phải ảnh hiện trường.</figcaption></figure>
+<p class="sapo">${esc(p.summary)}</p><figure class="cover pic"><div class="thumb">${art(p)}${photo(p)}</div>${p.image ? `<figcaption class="credit">Ảnh: <a href="${esc(p.image.page)}" target="_blank" rel="noopener noreferrer">${esc(p.image.credit)}</a></figcaption>` : ''}<figcaption class="drawn">Hình minh hoạ, không phải ảnh hiện trường.</figcaption></figure>
 ${visual(p.visual, p.tech)}${p.caveat ? `<p class="caveat"><b>Lưu ý:</b> ${esc(p.caveat)}</p>` : ''}<h4>Nguồn</h4>${sources(p)}</article>
 ${related.length ? `<section class="block">${head('Tin cùng chuyên mục')}${related.map(item).join('')}</section>` : ''}`;
 }
