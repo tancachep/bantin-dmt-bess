@@ -1,0 +1,74 @@
+{
+ "date": "2027-01-01",
+ "note": "",
+ "checkedAt": "07:06",
+ "posts": [
+  {
+   "id": "evnnpc-bess-27-tram",
+   "date": "2026-12-31",
+   "topic": "du-an",
+   "tech": "both",
+   "title": "EVNNPC: 27 trạm có pin lưu trữ đã vận hành, đặt mục tiêu thêm 1.746 MW điện mặt trời mái nhà",
+   "summary": "Cuối năm 2026, cả 47 trạm 110 kV giai đoạn đầu đã đóng điện hệ thống BESS, trong đó 27 trạm vận hành chính thức. Toàn chương trình gồm 83 trạm, 530 MW/1.060 MWh, dự kiến xong trước mùa nắng nóng 2027. Tổng công ty Điện lực miền Bắc cũng đặt mục tiêu phát triển thêm 1.746 MW điện mặt trời mái nhà, sau khoảng 1.002 MW phát triển mới trong năm 2026.",
+   "caveat": "Mốc hoàn thành và 1.746 MW là mục tiêu, chưa phải kết quả.",
+   "status": "single",
+   "visual": {
+    "type": "stat",
+    "value": "27/83",
+    "unit": "trạm",
+    "caption": "Trạm 110 kV có BESS đã vận hành chính thức"
+   },
+   "sources": [
+    {
+     "name": "Báo Công Thương (31/12/2026)",
+     "url": "https://congthuong.vn/evnnpc-vung-dong-dien-tiep-suc-tang-truong-mien-bac-487526.html"
+    }
+   ],
+   "image": {
+    "url": "https://cdn-i2.congthuong.vn/resize/DCqeLHJW7KyR5q_SpGMG7g2/upload/2026/12/31/screen-shot-2026-12-31-at-18-19-20-18194273.png",
+    "credit": "Báo Công Thương (31/12/2026)",
+    "page": "https://congthuong.vn/evnnpc-vung-dong-dien-tiep-suc-tang-truong-mien-bac-487526.html"
+   }
+  },
+  {
+   "id": "cn-tieu-chuan-hieu-suat-1-1",
+   "date": "2027-01-01",
+   "topic": "chinh-sach",
+   "tech": "pv",
+   "title": "Từ 1/1/2027, Trung Quốc bắt buộc mức hiệu suất tối thiểu với tấm pin và inverter bán trong nước",
+   "summary": "Ba tiêu chuẩn bắt buộc có hiệu lực từ hôm nay: hiệu suất tấm pin silic tinh thể và inverter (GB 47834-2026), cùng giới hạn tiêu hao năng lượng khi sản xuất polysilicon và silic đơn tinh thể. Ngưỡng tối thiểu cho tấm pin TOPCon và HJT là 23,2%, loại BC là 23,5%. Hàng không đạt không được bán hay sản xuất cho thị trường Trung Quốc, kể cả hàng làm trước ngày này.",
+   "caveat": "Theo giải thích của Bộ Công nghiệp và Công nghệ thông tin Trung Quốc, hàng xuất khẩu không bắt buộc theo. Khi mua cho dự án ở Việt Nam, yêu cầu kỹ thuật cần ghi rõ trong hợp đồng.",
+   "status": "confirmed",
+   "visual": {
+    "type": "bars",
+    "title": "Hiệu suất tấm pin tối thiểu tại Trung Quốc",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "TOPCon",
+      "value": 23.2
+     },
+     {
+      "label": "HJT",
+      "value": 23.2
+     },
+     {
+      "label": "BC",
+      "value": 23.5
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "OPIS (13/9/2026)",
+     "url": "https://www.opis.com/resources/energy-market-news-from-opis/china-clarifies-mandatory-pv-standards-ahead-of-2027-implementation/"
+    },
+    {
+     "name": "China Business Journal trên Tencent News (25/7/2026)",
+     "url": "https://news.qq.com/rain/a/20260725A02LAJ00"
+    }
+   ],
+   "image": null
+  }
+ ]
+}
