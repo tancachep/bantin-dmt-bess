@@ -1,0 +1,52 @@
+{
+ "date": "2027-01-02",
+ "note": "",
+ "checkedAt": "07:05",
+ "posts": [
+  {
+   "id": "tay-ninh-thu-tuc-ho-tro-dmtmn",
+   "date": "2026-12-31",
+   "topic": "chinh-sach",
+   "tech": "both",
+   "province": "Tây Ninh",
+   "title": "Tây Ninh công bố thủ tục nhận hỗ trợ điện mặt trời mái nhà, áp dụng từ 1/1/2027",
+   "summary": "Quyết định 25509/QĐ-UBND ngày 28/12/2026 quy định hộ gia đình nộp một bộ hồ sơ tại trung tâm hành chính công cấp tỉnh hoặc bất kỳ xã nào trong tỉnh, qua bưu chính hoặc trực tuyến. Thời hạn giải quyết và chi tiền tối đa 15 ngày làm việc. Mức hỗ trợ là 1 triệu đồng/kWp và 1 triệu đồng/kWh lưu trữ, mỗi phần tối đa 3 triệu đồng.",
+   "caveat": "Chỉ áp dụng cho hệ thống hoàn thành và vận hành từ 1/1/2027 đến hết 31/12/2030: tấm pin từ 1 kWp, pin lưu trữ (nếu có) từ 2 kWh. Hộ nhận tiền phải cam kết sử dụng ít nhất 3 năm.",
+   "status": "single",
+   "visual": {
+    "type": "stat",
+    "value": "15",
+    "unit": "ngày làm việc",
+    "caption": "Thời hạn tối đa giải quyết và chi trả hỗ trợ"
+   },
+   "sources": [
+    {
+     "name": "Vietnam.vn, dẫn Sở Công Thương Tây Ninh (31/12/2026)",
+     "url": "https://www.vietnam.vn/tay-ninh-cong-bo-thu-tuc-hanh-chinh-moi-ve-ho-tro-ho-gia-dinh-lap-dat-dien-mat-troi-mai-nha-tu-ngay-01-01-2027"
+    }
+   ],
+   "image": null
+  },
+  {
+   "id": "evnspc-dmtmn-bess-2026",
+   "date": "2026-12-31",
+   "topic": "thi-truong",
+   "tech": "both",
+   "title": "Miền Nam: 4.206 khách hàng điện mặt trời mái nhà đã lắp pin lưu trữ, gần 97,9 MWh",
+   "summary": "Tổng công ty Điện lực miền Nam (EVNSPC) cho biết đến cuối năm 2026, địa bàn có 6.905 nguồn điện mặt trời mái nhà, tổng công suất 736,772 MWp. Trong đó có 4.206 khách hàng đã lắp hệ thống lưu trữ. Tại hội nghị tổng kết, lãnh đạo EVN đề nghị EVNSPC phối hợp thêm với địa phương để phát triển điện mái nhà tự sản xuất, tự tiêu thụ.",
+   "status": "single",
+   "visual": {
+    "type": "stat",
+    "value": "97,9",
+    "unit": "MWh",
+    "caption": "Dung lượng lưu trữ khách hàng đã lắp tại địa bàn EVNSPC"
+   },
+   "sources": [
+    {
+     "name": "Tiền Phong (31/12/2026)",
+     "url": "https://tienphong.vn/evnspc-dat-nhieu-ket-qua-noi-bat-trong-cung-ung-dien-nam-2026-post1907904.tpo"
+    }
+   ]
+  }
+ ]
+}
